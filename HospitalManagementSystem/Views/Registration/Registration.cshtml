@@ -1,0 +1,59 @@
+﻿@{
+    ViewBag.Title = "Registration";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="text-center mb-4">
+    <h2 class="fw-bold">Create an Account</h2>
+</div>
+
+<form id="registrationForm" class="mx-auto" style="max-width: 400px;">
+
+    <div class="mb-3">
+        <label for="fullname" class="form-label">Full Name</label>
+        <input type="text" id="fullname" name="FullName" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" id="email" name="Email" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input type="text" id="username" name="Username" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" name="Password" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="confirm-password" class="form-label">Confirm Password</label>
+        <input type="password" id="confirm-password" class="form-control" required />
+    </div>
+
+    @*<div class="mb-3">
+        <label for="department" class="form-label">Department</label>
+        <input type="text" id="department" name="Department" class="form-control" required />
+    </div>*@
+
+    <div class="mb-3">
+        <label for="department" class="form-label">Department</label>
+        <select class="form-select" id="department" required>
+            <option value="" selected disabled>Select Department</option>
+            <option value="Department 1">Department 1</option>
+            <option value="Department 2">Department 2</option>
+            <option value="Department 3">Department 3</option>
+        </select>
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn btn-primary w-100">Register</button>
+    </div>
+
+    <p class="text-center mt-3">
+        Already have an account? <a href="@Url.Action("Login", "Login")">Login here</a>
+    </p>
+</form>

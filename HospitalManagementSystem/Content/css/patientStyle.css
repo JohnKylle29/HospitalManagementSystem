@@ -1,0 +1,258 @@
+﻿/* Patient List Header */
+.card-header {
+    background-color: #264653 !important; /* Deep Blue */
+    color: white !important;
+    font-weight: bold;
+    border-radius: 8px 8px 0 0;
+    padding: 12px;
+    font-size: 20px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Table Styles */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/*thead th,
+tbody td {
+    vertical-align: middle !important;
+    text-align: center;
+    padding: 10px;
+    white-space: nowrap;
+}*/
+    /* Align both header and data properly */
+    table.dataTable thead th,
+    table.dataTable tbody td {
+        text-align: center; /* Center both header and data */
+        vertical-align: middle; /* Center vertically */
+    }
+
+/* Table Header */
+thead th {
+    background-color: #2A9D8F !important; /* Teal */
+    color: white !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Table Row Background */
+tbody tr:nth-child(odd) {
+    background-color: #F1FAEE !important;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #ffffff !important;
+}
+
+/* Edit Button */
+.btn-edit {
+    background-color: #2A9D8F !important;
+    color: white !important;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+    .btn-edit:hover {
+        background-color: #21867a !important;
+    }
+
+/* Delete Button */
+.btn-delete {
+    background-color: #E76F51 !important;
+    color: white !important;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+    .btn-delete:hover {
+        background-color: #d95a3b !important;
+    }
+
+/* Add Patient Button */
+.btn-add {
+    background-color: #F4A261 !important;
+    color: white !important;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-add:hover {
+        background-color: #e49350 !important;
+    }
+
+/* Custom Card */
+.custom-card {
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table {
+        font-size: 14px;
+    }
+
+    .btn-add {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .btn-edit,
+    .btn-delete {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+}
+
+/* Make only "Patient List" white */
+h5.patient-list-title {
+    color: white;
+}
+
+
+/* Smaller Buttons */
+.btn-sm {
+    padding: 2px 6px !important; /* Smaller padding */
+    font-size: 12px !important; /* Smaller text */
+    line-height: 1 !important;
+    border-radius: 4px !important;
+}
+
+
+/* Fix for pagination text color */
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+    color: black !important; /* Ensure text is black */
+}
+/* Fix for "Show entries" text */
+.dataTables_wrapper .dataTables_length {
+    color: black !important; /* Make "Show entries" text black */
+}
+
+/* Fix for "Search" text */
+.dataTables_wrapper .dataTables_filter {
+    color: black !important; /* Make "Search" text black */
+}
+
+    /* Fix for pagination buttons */
+    .dataTables_wrapper .dataTables_paginate .paginate_button {
+        color: black !important; /* Ensure button text is black */
+        background-color: #f8f9fa !important; /* Light gray background */
+        border: 1px solid #ccc !important; /* Add a border */
+    }
+
+        /* Change active pagination button */
+        .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+            background-color: #2A9D8F !important; /* Blue for active page */
+            color: white !important;
+        }
+
+/* Fix for search box text */
+.dataTables_wrapper .dataTables_filter input {
+    color: black !important;
+    border: 1px solid #ccc !important;
+    background-color: white !important;
+}
+
+
+
+/* For edit Button - soft orange */
+/*.btn-for-edit {
+    background-color: #FF7F50 !important;
+    color: white !important;
+}
+
+    .btn-for-charging:hover {
+        background-color: #e49350 !important;
+    }*/
+
+/* FOR OPD Button - soft teal */
+/*.btn-for-opd {
+    background-color: #20C997 !important;
+    color: white !important;
+}
+
+    .btn-for-ipd:hover {
+        background-color: #21867a !important;
+    }*/
+
+
+
+/* Modal Header Style */
+.modal-header {
+    background-color: #264653 !important; /* Deep Blue */
+    color: white !important;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.modal-title {
+    color: white !important;
+}
+
+/* Modal Content Box */
+.modal-content {
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    border: none;
+}
+
+/* Modal Footer */
+.modal-footer {
+    border-top: 1px solid #eaeaea;
+    padding-top: 15px;
+}
+
+/* Save Button */
+.btn-save {
+    background-color: #2A9D8F !important; /* Teal */
+    color: white !important;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px 16px;
+}
+
+    .btn-save:hover {
+        background-color: #21867a !important;
+    }
+
+/* Cancel Button */
+.btn-cancel {
+    background-color: #F4A261 !important; /* Orange */
+    color: white !important;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px 16px;
+}
+
+    .btn-cancel:hover {
+        background-color: #e49350 !important;
+    }

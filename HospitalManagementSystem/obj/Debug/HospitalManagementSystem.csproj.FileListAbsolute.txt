@@ -1,0 +1,757 @@
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\New folder (2)\HMS Web\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Downloads\HospitalManagementSystem_022025\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_022225_v2\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem_031525_v3\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC BACKUP\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb
+C:\Users\Francia Guevarra\Documents\John Kylle Project\HMS\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\HospitalManagementSystem.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\csi.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.AppContext.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Console.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Http.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.ValueTuple.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\vbc.rsp
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\WebGrease.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\BCrypt.Net-Next.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Buffers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Memory.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Numerics.Vectors.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Helpers.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Mvc.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Optimization.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\System.Web.WebPages.Razor.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Newtonsoft.Json.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Antlr3.Runtime.pdb
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.csproj.CopyComplete
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.dll
+C:\Users\Kylle\Desktop\Kylle SC\HMS Web\SC\HospitalManagementSystem\HospitalManagementSystem\obj\Debug\HospitalManagementSystem.pdb

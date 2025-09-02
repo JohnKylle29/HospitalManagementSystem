@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="text-center mb-4">
+    <h2 class="fw-bold">Login</h2>
+</div>
+
+<form id="loginForm" class="mx-auto" style="max-width: 400px;" method="post">
+    <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input type="text" id="username" name="Username" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" name="Password" class="form-control" required />
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn btn-primary w-100">Login</button>
+    </div>
+
+    <p class="text-center mt-3">
+        Don't have an account? <a href="@Url.Action("Registration", "Registration")" class="text-decoration-none">Register here</a>
+    </p>
+</form>
+
+<script src="~/Scripts/js/Login.js"></script>
