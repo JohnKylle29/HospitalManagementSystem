@@ -12,7 +12,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class PatientsController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // Helper method for proper case formatting (for names and complaints)
         private static string ToProperCase(string str)

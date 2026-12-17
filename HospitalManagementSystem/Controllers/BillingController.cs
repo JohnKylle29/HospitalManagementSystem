@@ -15,7 +15,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class BillingController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // GET: Billing - Show unpaid cases unless the billing user requests all records.
         public ActionResult Billing(bool showAll = false)

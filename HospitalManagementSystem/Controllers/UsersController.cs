@@ -11,7 +11,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class UsersController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // GET: Users
         public ActionResult Users()

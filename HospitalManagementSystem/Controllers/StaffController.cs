@@ -12,7 +12,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class StaffController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // GET: Staff
         public ActionResult Staff()

@@ -26,10 +26,12 @@ A typical demo starts by registering a fictional patient and opening an outpatie
 
 1. Open [HospitalManagementSystem.sln](HospitalManagementSystem.sln) in Visual Studio 2022 on Windows. Install the **ASP.NET and web development** workload and the **.NET Framework 4.7.2 targeting pack** if needed.
 2. Create an empty `HMS_DB` database on your local SQL Server instance. Select `HMS_DB` and run [Database/01_CreateSchema.sql](Database/01_CreateSchema.sql). The script targets SQL Server 2019 and creates the application tables.
-3. Copy [ConnectionStrings.example.config](HospitalManagementSystem/ConnectionStrings.example.config) to `HospitalManagementSystem/ConnectionStrings.config`. Set `WMS_DBConnection` to your development SQL Server instance. The example uses Windows authentication. Keep your local connection file out of Git.
+3. Copy [ConnectionStrings.example.config](HospitalManagementSystem/ConnectionStrings.example.config) to `HospitalManagementSystem/ConnectionStrings.config`. Set `HMS` to your development SQL Server instance. The example uses Windows authentication. Keep your local connection file out of Git.
 4. Restore NuGet packages, build, and run with **IIS Express**. Use **Register** to create a development account. An authorized administrator or database owner can assign module permissions in the development environment. The schema script starts with an empty `Users` table.
 
 Use synthetic patient data and a dedicated local development database for demos. This project is a portfolio demonstration.
+
+When updating an older checkout, rename the connection string entry in your local configuration to `HMS`. The database name stays `HMS_DB`.
 
 ## Repository layout
 

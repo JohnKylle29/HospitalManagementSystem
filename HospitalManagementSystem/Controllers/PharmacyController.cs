@@ -12,7 +12,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class PharmacyController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
         //public ActionResult Pharmacy()
         //{
         //    // Check if user is authenticated

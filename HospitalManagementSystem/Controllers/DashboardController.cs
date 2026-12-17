@@ -9,7 +9,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class DashboardController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // GET: Dashboard - Show patient totals, permitted sales information, and module shortcuts.
         public ActionResult Index()

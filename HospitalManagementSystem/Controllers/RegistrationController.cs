@@ -9,7 +9,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class RegistrationController : Controller
     {
-        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        private readonly string _connectionString = ConfigurationManager.ConnectionStrings["HMS"].ConnectionString;
 
         // GET: Registration
         public ActionResult Registration()
