@@ -13,6 +13,89 @@ namespace HospitalManagementSystem.Controllers
         private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
 
         // GET: Outpatients
+        //public ActionResult Outpatients()
+        //{
+        //    // Check if the user is logged in
+        //    if (Session["UserID"] == null)
+        //    {
+        //        return RedirectToAction("Login", "Login"); // Redirect to Login if not authenticated
+        //    }
+
+        //    // Check if the user has permission to access Patients
+        //    if (Session["CanAccessPatients"] == null || !(bool)Session["CanAccessPatients"])
+        //    {
+        //        ViewBag.AccessDenied = true; // Flag for Access Denied
+        //        return PartialView("_Outpatients"); // Return the same Partial View
+        //    }
+
+        //    ViewBag.CanAccessPatients = (bool)Session["CanAccessPatients"];
+
+        //    List<OutPatients> outpatientList = new List<OutPatients>();
+
+        //    using (SqlConnection conn = new SqlConnection(_connectionString))
+        //    {
+        //        conn.Open();
+
+        //        // Update IsOutpatient = 0 for records older than 24 hours
+        //        string updateQuery = @"
+        //            UPDATE Patients
+        //            SET IsOutpatient = 0
+        //            WHERE PatientID IN (
+        //                SELECT p.PatientID
+        //                FROM Patients p
+        //                WHERE p.IsOutpatient = 1
+        //                AND NOT EXISTS (
+        //                    SELECT 1
+        //                    FROM OPDPatients o
+        //                    WHERE o.PatientID = p.PatientID
+        //                    AND o.OPDDate >= DATEADD(HOUR, -24, GETDATE())
+        //                ))";
+
+        //        using (SqlCommand updateCmd = new SqlCommand(updateQuery, conn))
+        //        {
+        //            updateCmd.ExecuteNonQuery(); // Execute the update command to reset IsOutpatient for old records
+        //        }
+
+        //        // Select only the records where IsOutpatient = 1 (the 24-hour check is already handled)
+        //        string query = @"
+        //            SELECT
+        //                o.CaseID,
+        //                p.PatientID,
+        //                p.FirstName + ' ' +
+        //                ISNULL(p.MiddleName + ' ', '') +
+        //                p.LastName AS FullName,
+        //                o.OPDDate
+        //            FROM Patients p
+        //            CROSS APPLY (
+        //                SELECT TOP 1 *
+        //                FROM OPDPatients o
+        //                WHERE o.PatientID = p.PatientID
+        //                ORDER BY o.OPDDate DESC
+        //            ) o
+        //            WHERE p.IsOutpatient = 1
+        //        ";
+
+        //        using (SqlCommand cmd = new SqlCommand(query, conn))
+        //        {
+        //            using (SqlDataReader reader = cmd.ExecuteReader())
+        //            {
+        //                while (reader.Read())
+        //                {
+        //                    outpatientList.Add(new OutPatients
+        //                    {
+        //                        CaseID = reader.GetInt32(reader.GetOrdinal("CaseID")),
+        //                        PatientID = reader.GetInt32(reader.GetOrdinal("PatientID")),
+        //                        FullName = reader.GetString(reader.GetOrdinal("FullName")),
+        //                        OPDDate = reader.GetDateTime(reader.GetOrdinal("OPDDate"))
+        //                    });
+        //                }
+        //            }
+        //        }
+        //    }
+
+        //    return PartialView("_Outpatients", outpatientList);
+        //}
+
         public ActionResult Outpatients()
         {
             // Check if the user is logged in
@@ -38,18 +121,18 @@ namespace HospitalManagementSystem.Controllers
 
                 // Update IsOutpatient = 0 for records older than 24 hours
                 string updateQuery = @"
-                    UPDATE Patients
+                    UPDATE p
                     SET IsOutpatient = 0
-                    WHERE PatientID IN (
-                        SELECT p.PatientID
-                        FROM Patients p
-                        WHERE p.IsOutpatient = 1
-                        AND NOT EXISTS (
-                            SELECT 1
-                            FROM OPDPatients o
-                            WHERE o.PatientID = p.PatientID
-                            AND o.OPDDate >= DATEADD(HOUR, -24, GETDATE())
-                        ))";
+                    FROM Patients p
+                    CROSS APPLY (
+                        SELECT TOP 1 o.OPDDate
+                        FROM OPDPatients o
+                        WHERE o.PatientID = p.PatientID
+                        ORDER BY o.OPDDate DESC
+                    ) o
+                    WHERE p.IsOutpatient = 1
+                    AND o.OPDDate < DATEADD(HOUR, -24, GETDATE());
+                ";
 
                 using (SqlCommand updateCmd = new SqlCommand(updateQuery, conn))
                 {

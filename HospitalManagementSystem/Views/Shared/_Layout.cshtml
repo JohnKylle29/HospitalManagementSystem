@@ -1,283 +1,99 @@
-﻿@{
-    ViewBag.Title = "Dashboard";
+@{
+    var activeSection = (ViewBag.ActiveSection as string) ?? "dashboard";
 }
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>@ViewBag.Title</title>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/jvectormap/2.0.2/jquery-jvectormap.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/simplebar/5.1.0/simplebar.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/perfect-scrollbar/1.4.0/css/perfect-scrollbar.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/metisMenu/3.0.6/metisMenu.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.4/css/boxicons.min.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css'>
-    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewBag.Title | HMS</title>
+    <link rel="icon" type="image/png" href="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/img/hms-mark.png"))">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="~/Content/css/style.css">
-
-    <!-- DataTables CSS -->
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
-
+    <link rel="stylesheet" href="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/css/hms.css"))">
     @RenderSection("Styles", required: false)
 </head>
-<body>
-    <div class="wrapper">
-
-        <!-- SIDEBAR -->
-        <div class="sidebar-wrapper">
-            <div class="sidebar-header">
-                <div>
-                    <img src="https://codervent.com/rocker/demo/vertical/assets/images/logo-icon.png" class="logo-icon" alt="logo icon">
-                </div>
-                <div>
-                    <h4 class="logo-text">HMS</h4>
-                </div>
-                <div class="toggle-icon ms-auto">
-                    <i class='bx bx-arrow-back'></i>
-                </div>
+<body class="hms-app">
+    <a class="visually-hidden-focusable hms-skip-link" href="#content-area">Skip to content</a>
+    <div class="hms-shell">
+        <aside class="hms-sidebar" id="hms-sidebar" aria-label="Main navigation">
+            <div class="hms-sidebar-header">
+                <a class="hms-brand" href="@Url.Action("Index", "Dashboard")">
+                    <img src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/img/hms-mark.png"))" width="40" height="40" alt="">
+                    <span class="hms-wordmark">HMS<small>Hospital Management</small></span>
+                </a>
+                <button type="button" class="hms-icon-button hms-nav-close" id="hms-nav-close" aria-label="Close navigation">
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
             </div>
-
-            <ul class="metismenu" id="menu">
-                <li class="mm-active">
-                    <a href="@Url.Action("Index", "Dashboard")">
-                        <div class="parent-icon"><i class='bx bx-home-alt'></i></div>
-                        <div class="menu-title">Dashboard</div>
+            <nav id="menu">
+                <a class="hms-nav-link" href="@Url.Action("Index", "Dashboard")" data-section="dashboard" aria-current="@(activeSection == "dashboard" ? "page" : null)">
+                    <i class="bi bi-grid" aria-hidden="true"></i> Dashboard
+                </a>
+                <div class="hms-nav-group">
+                    <p>Patient care</p>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Patients", "Patients")" data-section="patients">
+                        <i class="bi bi-person-vcard" aria-hidden="true"></i> Patient List
                     </a>
-                </li>
-
-                @*Patients*@
-                <li>
-                    <a href="javascript:void(0);" class="has-arrow">
-                        <div class="parent-icon"><i class="bi bi-person-wheelchair"></i></div>
-                        <div class="menu-title">Patients</div>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Outpatients", "Outpatients")" data-section="outpatients">
+                        <i class="bi bi-person-walking" aria-hidden="true"></i> Outpatients
                     </a>
-                    <ul class="mm-collapse">
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Patients", "Patients")"
-                               data-section="patients">
-                                <i class='bx bx-radio-circle'></i> Patient List
-                            </a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Outpatients", "Outpatients")"
-                               data-section="outpatients">
-                                <i class='bx bx-radio-circle'></i> Outpatient
-                            </a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Inpatients", "Inpatients")"
-                               data-section="inpatients">
-                                <i class='bx bx-radio-circle'></i> Inpatient
-                            </a>
-                        </li>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Inpatients", "Inpatients")" data-section="inpatients">
+                        <i class="bi bi-hospital" aria-hidden="true"></i> Inpatients
+                    </a>
+                </div>
+                <div class="hms-nav-group">
+                    <p>Operations</p>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Pharmacy", "Pharmacy")" data-section="pharmacy">
+                        <i class="bi bi-capsule" aria-hidden="true"></i> Pharmacy
+                    </a>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Inventory", "Inventory")" data-section="inventory" aria-current="@(activeSection == "inventory" ? "page" : null)">
+                        <i class="bi bi-box-seam" aria-hidden="true"></i> Inventory
+                    </a>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Billing", "Billing")" data-section="billing" aria-current="@(activeSection == "billing" ? "page" : null)">
+                        <i class="bi bi-receipt" aria-hidden="true"></i> Billing
+                    </a>
+                </div>
+                <div class="hms-nav-group">
+                    <p>Administration</p>
+                    <a href="#" class="hms-nav-link load-content" data-url="@Url.Action("Users", "Users")" data-section="users">
+                        <i class="bi bi-people" aria-hidden="true"></i> Users
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <div class="hms-workspace" id="hms-workspace">
+            <header class="hms-topbar">
+                <button type="button" class="hms-icon-button hms-nav-toggle" id="hms-nav-toggle" aria-controls="hms-sidebar" aria-expanded="false" aria-label="Open navigation">
+                    <i class="bi bi-list" aria-hidden="true"></i>
+                </button>
+                <span id="hms-current-section">@((ViewBag.WorkspaceTitle as string) ?? "Dashboard")</span>
+                <div class="dropdown ms-auto">
+                    <button class="hms-account dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
+                        <img src="@(Session["ProfilePicture"] ?? Url.Content("~/Content/img/default-avatar.jpg"))" width="38" height="38" alt="">
+                        <span><strong>@Session["FullName"]</strong><small>@Session["Department"]</small></span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="@Url.Action("Logout", "Login")">Sign out</a></li>
                     </ul>
-                </li>
-
-                @*Pharmacy*@
-                <li>
-                    <a href="javascript:void(0);" class="has-arrow">
-                        <div class="parent-icon"><i class="bi bi-capsule"></i></div>
-                        <div class="menu-title">Pharmacy</div>
-                    </a>
-                    <ul class="mm-collapse">
-                        <li>
-                            @*<a href="javascript:void(0);" class="load-content" data-url="@Url.Action("Pharmacy", "Pharmacy")"  data-section="pharmacy">
-                                    <i class='bx bx-radio-circle'></i> Pharmacy
-                                </a>*@
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Pharmacy", "Pharmacy")"
-                               data-section="pharmacy">
-                                <i class='bx bx-radio-circle'></i> Pharmacy
-                            </a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Inventory", "Inventory")"
-                               data-section="inventory">
-                                <i class='bx bx-radio-circle'></i> Inventory
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                @*Billing*@
-                <li>
-                    <a href="javascript:void(0);" class="has-arrow">
-                        <div class="parent-icon"><i class="bi bi-file-earmark-medical-fill"></i></div>
-                        <div class="menu-title">Billing</div>
-                    </a>
-                    <ul class="mm-collapse">
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Billing", "Billing")"
-                               data-section="billing">
-                                <i class='bx bx-radio-circle'></i> Billing
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                @*Staff*@
-                <li>
-                    <a href="javascript:void(0);" class="has-arrow">
-                        <div class="parent-icon"><i class="bi bi-people-fill"></i></div>
-                        <div class="menu-title">Staff</div>
-                    </a>
-                    <ul class="mm-collapse">
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Staff", "Staff")"
-                               data-section="staff">
-                                <i class='bx bx-radio-circle'></i> Staff List
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                @*Users*@
-                <li>
-                    <a href="javascript:void(0);" class="has-arrow">
-                        <div class="parent-icon"><i class="bi bi-person-fill-gear"></i></div>
-                        <div class="menu-title">Users</div>
-                    </a>
-                    <ul class="mm-collapse">
-                        <li>
-                            <a href="javascript:void(0);"
-                               class="load-content"
-                               data-url="@Url.Action("Users", "Users")"
-                               data-section="users">
-                                <i class='bx bx-radio-circle'></i> User List
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-            </ul>
-        </div>
-        <!-- END SIDEBAR -->
-        <!-- HEADER -->
-        <header>
-            <div class="topbar d-flex align-items-center">
-                <nav class="navbar navbar-expand gap-3">
-                    <div class="mobile-toggle-menu">
-                        <i class='bx bx-menu'></i>
-                    </div>
-                    <div class="system-title">
-                        <h5 class="mb-0 fw-bold">Hospital Management System</h5>
-                    </div>
-                    <div class="top-menu ms-auto">
-                        <ul class="navbar-nav align-items-center gap-1">
-                        </ul>
-                    </div>
-                    <div class="user-box dropdown px-3">
-                        <a class="d-flex align-items-center nav-link dropdown-toggle gap-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            <img src="@Session["ProfilePicture"]" class="user-img" alt="user avatar">
-                            <div class="user-info">
-                                <p class="user-name mb-0">@Session["FullName"]</p>
-                                <p class="designattion mb-0">@Session["Department"]</p>
-                            </div>
-                        </a>
-                        <ul class="dropdown-menu dropdown-menu-end">
-                            @*<li><a class="dropdown-item d-flex align-items-center" href="@Url.Action("Profile", "User")"><i class="bx bx-user fs-5"></i><span>Profile</span></a></li>
-                                <li><div class="dropdown-divider mb-0"></div></li>*@
-                            <li><a class="dropdown-item d-flex align-items-center" href="@Url.Action("Logout", "Login")"><i class="bx bx-log-out-circle"></i><span>Logout</span></a></li>
-                        </ul>
-                    </div>
-                </nav>
-            </div>
-        </header>
-        <!-- END HEADER -->
-        <!-- BACK TO TOP BUTTON -->
-        <a href="javascript:;" class="back-to-top"><i class='bx bxs-up-arrow-alt'></i></a>
-
-        <!-- MAIN CONTENT -->
-        <div class="container mt-3">
-            <div id="content-area">
+                </div>
+            </header>
+            <main id="content-area" class="hms-content" tabindex="-1">
                 @RenderBody()
-            </div>
+            </main>
         </div>
-
+        <div id="hms-nav-scrim" class="hms-nav-scrim" hidden></div>
     </div>
+    <div id="hms-notices" class="hms-notices"></div>
 
-    @RenderSection("Scripts", required: false)
-
-    <!-- SCRIPTS -->
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/simplebar/5.1.0/simplebar.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/metisMenu/3.0.6/metisMenu.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/perfect-scrollbar/1.4.0/perfect-scrollbar.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/jvectormap/2.0.2/jquery-jvectormap.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.2.1/chart.umd.min.js'></script>
-    <script src="~/Content/js/script.js"></script>
-
-    <!-- DataTables JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/HmsFeedback.js"))"></script>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const menu = document.getElementById("menu");
-            if (menu && typeof MetisMenu !== "undefined") {
-                new MetisMenu(menu);
-            }
-
-            document.querySelectorAll(".load-content").forEach(function (link) {
-                link.addEventListener("click", function (e) {
-                    e.preventDefault();
-
-                    const url = link.getAttribute("data-url");
-                    const section = link.getAttribute("data-section");
-                    const contentArea = document.getElementById("content-area");
-
-                    if (url && contentArea) {
-                        contentArea.innerHTML = "<h2>Loading...</h2>";
-
-                        fetch(url)
-                            .then(response => response.ok ? response.text() : Promise.reject())
-                            .then(data => {
-                                contentArea.innerHTML = data;
-
-                                // Call post-load setup based on the section
-                                switch (section) {
-                                    case "patients":
-                                        loadPatientsPartial(); break;
-                                    case "outpatients":
-                                        loadOutPatientsPartial(); break;
-                                    case "inpatients":
-                                        loadInPatientsPartial(); break;
-                                    case "pharmacy":
-                                        loadPharmacyPartial(); break;
-                                    case "billing":
-                                        loadBillingPartial(); break;
-                                    case "inventory":
-                                        loadInvetoryPartial(); break;
-                                    case "staff":
-                                        loadStaffsPartial(); break;
-                                    case "users":
-                                        loadUsersPartial(); break;
-                                    // Add more as needed
-                                }
-                            })
-                            .catch(() => {
-                                contentArea.innerHTML = "<h2>Error loading page.</h2>";
-                            });
-                    }
-                });
-            });
-        });
-
         // Reusable Age Calculation Function
         function EditcalculateAge(dobInput, ageInput) {
             if (dobInput && dobInput.value) {
@@ -331,13 +147,12 @@
 
         // Disable button function
         function disableOPDButtons() {
-            console.log("Found buttons:", $(".btn-for-opd").length);
+
 
             $(".btn-for-opd").each(function () {
                 var isOutpatient = parseInt($(this).data("isoutpatient"));
                 var isInpatient = parseInt($(this).data("isinpatient"));
 
-                console.log("isOutpatient:", isOutpatient, "isInpatient:", isInpatient);
 
                 if (isOutpatient === 1 || isInpatient === 1) {
                     $(this).prop("disabled", true)
@@ -352,14 +167,16 @@
         }
     </script>
 
-    <script src="~/Scripts/js/Patient.js"></script>
-    <script src="~/Scripts/js/Outpatient.js"></script>
-    <script src="~/Scripts/js/Inpatient.js"></script>
-    <script src="~/Scripts/js/Pharmacy.js"></script>
-    <script src="~/Scripts/js/Billing.js"></script>
-    <script src="~/Scripts/js/Inventory.js"></script>
-    <script src="~/Scripts/js/Staff.js"></script>
-    <script src="~/Scripts/js/User.js"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Patient.js"))"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Outpatient.js"))"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Inpatient.js"))"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Pharmacy.js"))"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Billing.js"))"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Inventory.js"))"></script>
+    @*<script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Staff.js"))"></script>*@
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/User.js"))"></script>
 
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/HmsWorkspace.js"))"></script>
+    @RenderSection("Scripts", required: false)
 </body>
 </html>

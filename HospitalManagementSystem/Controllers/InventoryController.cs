@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Configuration;
 using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Web.Mvc;
 using HospitalManagementSystem.Models;
 using System.Globalization;
@@ -10,6 +11,7 @@ namespace HospitalManagementSystem.Controllers
 {
     public class InventoryController : Controller
     {
+        private const int DefaultLowStockCutoff = 10;
         private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
 
         // GET: Inventory
@@ -58,6 +60,99 @@ namespace HospitalManagementSystem.Controllers
             }
 
             return PartialView("_Inventory", inventoryList);
+        }
+
+        // GET: StockReport - Show current supply quantities and let authorized users filter by stock status.
+        [HttpGet]
+        public ActionResult StockReport(string stockFilter, string lowStockCutoff)
+        {
+            if (Session["UserID"] == null)
+            {
+                return RedirectToAction("Login", "Login");
+            }
+
+            if (!true.Equals(Session["CanAccessPharmacy"]))
+            {
+                return new HttpStatusCodeResult(403, "Inventory access is required.");
+            }
+
+            Response.Cache.SetNoStore();
+            var report = new InventoryStockReport
+            {
+                StockFilter = stockFilter ?? "all",
+                LowStockCutoff = Request.QueryString["lowStockCutoff"] == null
+                    ? DefaultLowStockCutoff.ToString(CultureInfo.InvariantCulture)
+                    : lowStockCutoff ?? string.Empty
+            };
+
+            if (report.StockFilter != "all" && report.StockFilter != "low" && report.StockFilter != "out")
+            {
+                report.ErrorMessage = "Select All items, Low stock, or Out of stock.";
+                return View(report);
+            }
+
+            if (!int.TryParse(report.LowStockCutoff, NumberStyles.None, CultureInfo.InvariantCulture, out int cutoff))
+            {
+                report.ErrorMessage = "Enter a whole-number low-stock cutoff of zero or more.";
+                return View(report);
+            }
+
+            try
+            {
+                LoadStockReport(report, cutoff);
+            }
+            catch (SqlException ex)
+            {
+                Trace.TraceError("Unable to load the Inventory Stock Report. SQL error number: {0}.", ex.Number);
+                report.ErrorMessage = "The Inventory Stock Report couldn't be loaded. Try again.";
+            }
+
+            return View(report);
+        }
+
+        // Read the current stock once so the summary and filtered rows reflect the same quantities.
+        private void LoadStockReport(InventoryStockReport report, int cutoff)
+        {
+            const string query = @"SELECT SupplyID, SupplyName, SupplyQty
+                                    FROM dbo.MedicalSupply
+                                    ORDER BY SupplyQty ASC, SupplyName ASC, SupplyID ASC;";
+
+            using (SqlConnection conn = new SqlConnection(_connectionString))
+            {
+                conn.Open();
+                using (SqlCommand cmd = new SqlCommand(query, conn))
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        int quantity = reader.GetInt32(reader.GetOrdinal("SupplyQty"));
+                        InventoryStockStatus status = GetStockStatus(quantity, cutoff);
+                        report.TotalItems++;
+                        if (status == InventoryStockStatus.LowStock) report.LowStockItems++;
+                        if (status == InventoryStockStatus.OutOfStock) report.OutOfStockItems++;
+
+                        if (report.StockFilter == "all" ||
+                            (report.StockFilter == "low" && status == InventoryStockStatus.LowStock) ||
+                            (report.StockFilter == "out" && status == InventoryStockStatus.OutOfStock))
+                        {
+                            report.Items.Add(new InventoryStockItem
+                            {
+                                SupplyID = reader.GetInt32(reader.GetOrdinal("SupplyID")),
+                                SupplyName = reader.GetString(reader.GetOrdinal("SupplyName")),
+                                SupplyQty = quantity,
+                                Status = status
+                            });
+                        }
+                    }
+                }
+            }
+        }
+
+        // Treat zero or negative quantities as out of stock before applying the low-stock cutoff.
+        private static InventoryStockStatus GetStockStatus(int quantity, int cutoff)
+        {
+            if (quantity <= 0) return InventoryStockStatus.OutOfStock;
+            return quantity <= cutoff ? InventoryStockStatus.LowStock : InventoryStockStatus.InStock;
         }
 
         [HttpPost]

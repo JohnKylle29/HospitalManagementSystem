@@ -1,6 +1,7 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Configuration;
+using System.Data;
 using System.Data.SqlClient;
 using System.Web.Mvc;
 using HospitalManagementSystem.Models;
@@ -110,35 +111,52 @@ namespace HospitalManagementSystem.Controllers
 
 
         [HttpPost]
+        [ValidateAccountRequest]
         public JsonResult EditUser(Users user)
         {
+            if (Session["UserID"] == null || !string.Equals(Session["Role"] as string, "Administrator", StringComparison.Ordinal))
+                return Json(new { success = false, message = "Administrator access is required to edit a user." });
+
+            if (user == null || user.UserID <= 0 || string.IsNullOrWhiteSpace(user.FullName) ||
+                string.IsNullOrWhiteSpace(user.Department) || string.IsNullOrWhiteSpace(user.Role))
+                return Json(new { success = false, message = "Complete the required account fields." });
+
+            var errors = AccountIdentity.Validate(user);
+            if (errors.Count > 0)
+                return Json(new { success = false, message = "Check the highlighted fields.", errors });
+
             try
             {
-                using (SqlConnection conn = new SqlConnection(_connectionString))
+                using (var connection = new SqlConnection(_connectionString))
                 {
-                    conn.Open();
-                    string query = @"UPDATE Users
-                             SET FullName = @FullName, Email = @Email, Username = @Username, Department = @Department, Role = @Role
-                             WHERE UserID = @UserID";
-
-                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    connection.Open();
+                    using (var transaction = connection.BeginTransaction(IsolationLevel.Serializable))
                     {
-                        cmd.Parameters.AddWithValue("@UserID", user.UserID);  // Ensure UserID is used for the update
-                        cmd.Parameters.AddWithValue("@Fullname", user.FullName);
-                        cmd.Parameters.AddWithValue("@Email", user.Email);
-                        cmd.Parameters.AddWithValue("@Username", user.Username);
-                        cmd.Parameters.AddWithValue("@Department", user.Department);
-                        cmd.Parameters.AddWithValue("@Role", user.Role);
+                        errors = AccountIdentity.FindConflicts(connection, transaction, user, user.UserID);
+                        if (errors.Count > 0)
+                            return Json(new { success = false, message = "Check the highlighted fields.", errors });
 
-                        cmd.ExecuteNonQuery();
+                        const string query = @"UPDATE dbo.Users
+                            SET FullName = @FullName, Email = @Email, Username = @Username, Department = @Department, Role = @Role
+                            WHERE UserID = @UserID;";
+                        using (var command = new SqlCommand(query, connection, transaction))
+                        {
+                            AccountIdentity.AddParameters(command, user);
+                            command.Parameters.Add("@UserID", SqlDbType.Int).Value = user.UserID;
+                            command.Parameters.AddWithValue("@FullName", user.FullName);
+                            command.Parameters.AddWithValue("@Department", user.Department);
+                            command.Parameters.AddWithValue("@Role", user.Role);
+                            if (command.ExecuteNonQuery() == 0)
+                                return Json(new { success = false, message = "This user no longer exists. Refresh the user list." });
+                        }
+                        transaction.Commit();
                     }
                 }
-
                 return Json(new { success = true, message = "User updated successfully!" });
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                return Json(new { success = false, message = ex.Message });
+                return Json(new { success = false, message = "The account could not be updated. Try again." });
             }
         }
 
@@ -148,7 +166,7 @@ namespace HospitalManagementSystem.Controllers
             using (SqlConnection conn = new SqlConnection(_connectionString))
             {
                 conn.Open();
-                string query = @"SELECT UserID, FullName, CanAccessPatients, CanAccessPharmacy, CanAccessStaff, CanAccessUsers
+                string query = @"SELECT UserID, FullName, CanAccessPatients, CanAccessPharmacy, CanAccessBilling, CanAccessUsers
                          FROM Users WHERE UserID = @UserID";
 
                 using (SqlCommand cmd = new SqlCommand(query, conn))
@@ -165,7 +183,8 @@ namespace HospitalManagementSystem.Controllers
                                 FullName = reader["FullName"].ToString(),
                                 CanAccessPatients = reader.GetBoolean(reader.GetOrdinal("CanAccessPatients")),
                                 CanAccessPharmacy = reader.GetBoolean(reader.GetOrdinal("CanAccessPharmacy")),
-                                CanAccessStaff = reader.GetBoolean(reader.GetOrdinal("CanAccessStaff")),
+                                CanAccessBilling = reader.GetBoolean(reader.GetOrdinal("CanAccessBilling")),
+                                //CanAccessStaff = reader.GetBoolean(reader.GetOrdinal("CanAccessStaff")),
                                 CanAccessUsers = reader.GetBoolean(reader.GetOrdinal("CanAccessUsers"))
                             };
 
@@ -191,7 +210,7 @@ namespace HospitalManagementSystem.Controllers
                     string query = @"UPDATE Users
                              SET CanAccessPatients = @CanAccessPatients,
                                  CanAccessPharmacy = @CanAccessPharmacy,
-                                 CanAccessStaff = @CanAccessStaff,
+                                 CanAccessBilling = @CanAccessBilling,
                                  CanAccessUsers = @CanAccessUsers
                              WHERE UserID = @UserID";
 
@@ -200,7 +219,8 @@ namespace HospitalManagementSystem.Controllers
                         cmd.Parameters.AddWithValue("@UserID", model.UserID);
                         cmd.Parameters.AddWithValue("@CanAccessPatients", model.CanAccessPatients);
                         cmd.Parameters.AddWithValue("@CanAccessPharmacy", model.CanAccessPharmacy);
-                        cmd.Parameters.AddWithValue("@CanAccessStaff", model.CanAccessStaff);
+                        cmd.Parameters.AddWithValue("@CanAccessBilling", model.CanAccessBilling);
+                        //cmd.Parameters.AddWithValue("@CanAccessStaff", model.CanAccessStaff);
                         cmd.Parameters.AddWithValue("@CanAccessUsers", model.CanAccessUsers);
 
                         cmd.ExecuteNonQuery();

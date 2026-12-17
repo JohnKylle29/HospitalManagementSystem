@@ -1,22 +1,5 @@
-﻿// Load Partial View when submenu is clicked
-function loadOutPatientsPartial() {
-    $.ajax({
-        url: '/Outpatients/Outpatients',
-        type: 'GET',
-        success: function (data) {
-            $("#OutpatientsTableContainer").html(data);
-
-            // Call checkIfInpatient for each patient with their respective button
-            $('#OutpatientsTableContainer .btn-for-ipd').each(function () {
-                var patientId = $(this).data('patient-id');
-                checkIfInpatient(patientId, this); // Disable the button if the patient is inpatient
-            });
-        },
-        error: function () {
-            alert("Error loading Outpatient records.");
-        }
-    });
-}
+// Load Partial View when submenu is clicked
+function loadOutPatientsPartial() { return HmsWorkspace.refresh("#OutpatientsTableContainer", "/Outpatients/Outpatients"); }
 
 // Function to check if a patient is inpatient
 function checkIfInpatient(patientId, button) {
@@ -25,9 +8,7 @@ function checkIfInpatient(patientId, button) {
         type: 'GET',
         data: { patientId: patientId },
         success: function (isInpatient) {
-            if (isInpatient) {
-                $(button).prop('disabled', true); // Disable the button if the patient is inpatient
-            }
+            button.disabled = isInpatient !== false;
         },
         error: function () {
             console.error('Failed to check inpatient status.');
@@ -38,12 +19,13 @@ function checkIfInpatient(patientId, button) {
 // Preview Outpatient Latest Complaint
 function loadOPDPatientandComplaint(caseId) {
     if (!caseId) {
-        alert("No Case ID provided.");
+        HmsFeedback.notice('Select an outpatient case from the list.');
         return;
     }
 
     // Set the hidden field value for saving later
     $('#PCaseId').val(caseId);
+    $("[data-hms-case]").text("Case ID: " + caseId);
 
     $.ajax({
         url: '/Outpatients/GetPatientByCaseId',
@@ -81,20 +63,20 @@ function loadOPDPatientandComplaint(caseId) {
 function saveIPD(patientId, btn) {
     var ipdData = { PatientId: patientId };
 
-    $.ajax({
+    HmsFeedback.submit(btn, {
         url: '/Outpatients/SaveIPD',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(ipdData),
         success: function (response) {
-            alert(response.message);
+            HmsFeedback.result(response, "Patient admitted.", "Unable to admit the patient.");
             if (response.success) {
                 loadOutPatientsPartial(); // Reload OPD records if needed
             }
         },
         error: function (xhr, status, error) {
-            console.error("Save OPD Error:", xhr.responseText);
-            alert("An error occurred while saving the IPD data.");
+
+            HmsFeedback.notice('Admission could not be confirmed. Check the Inpatients list before trying again.');
         }
     });
 }
@@ -135,36 +117,37 @@ function loadOutPatientRecentSupplies(caseId) {
 }
 
 // Global variable to store supplies
-var suppliesData = [];
+var suppliesDataOPD = [];
 var selectedSupplyIds = []; // Keeps track of selected supplies
 
 // Load Medical Supplies (fetch once and store)
-function loadMedicalSupplies() {
+function loadMedicalSuppliesOPD() {
     $.ajax({
         url: '/MedicalSupply/GetMedicalSupplies',
         type: 'GET',
         success: function (supplies) {
-            suppliesData = supplies; // Store supplies in global array
+            suppliesDataOPD = supplies;
+            populateAllSelectsOPD();
         },
         error: function () {
-            alert('Failed to load supplies.');
+            HmsFeedback.notice('Failed to load supplies.');
         }
     });
 }
 
 // Populate supplies into all <select> elements
-function populateAllSelects() {
-    $("#forChargingModal select[name='supplyName[]']").each(function () {
-        populateSelectOptions($(this));
+function populateAllSelectsOPD() {
+    $("[data-hms-visit='outpatients'] select[name='supplyName[]']").each(function () {
+        populateSelectOptionsOPD($(this));
     });
 }
 
 // Populate supplies into a specific select
-function populateSelectOptions($select) {
+function populateSelectOptionsOPD($select) {
     $select.empty();
     $select.append('<option value="" disabled selected>Select Supply</option>');
 
-    suppliesData.forEach(function (supply) {
+    suppliesDataOPD.forEach(function (supply) {
         // Disable supply options that have already been selected
         if (selectedSupplyIds.includes(supply.SupplyID)) {
             return;
@@ -181,7 +164,7 @@ function populateSelectOptions($select) {
 }
 
 // When user changes supply dropdown, show available quantity
-$(document).on('change', 'select[name="supplyName[]"]', function () {
+$(document).on('change', '[data-hms-visit="outpatients"] select[name="supplyName[]"]', function () {
     var selectedOption = $(this).find('option:selected');
     var availableQty = selectedOption.data('qty') || 0;
 
@@ -196,7 +179,7 @@ $(document).on('change', 'select[name="supplyName[]"]', function () {
 });
 
 // Add a new supply row dynamically
-function addSupplyRow() {
+function addSupplyRowOPD() {
     var newRow = `
         <div class="row mb-2 supply-row">
             <div class="col-md-4">
@@ -216,11 +199,11 @@ function addSupplyRow() {
         </div>`;
 
     $("#supplyRowsContainer").append(newRow);
-    populateSelectOptions($("#supplyRowsContainer .supply-row:last select")); // Populate newly added select
+    populateSelectOptionsOPD($("#supplyRowsContainer .supply-row:last select")); // Populate newly added select
 }
 
 // Remove a supply row and remove the supply from selectedSupplyIds array
-$(document).on('click', '.removeRowBtn', function () {
+$(document).on('click', '[data-hms-visit="outpatients"] .removeRowBtn', function () {
     var $row = $(this).closest('.supply-row');
     var supplyId = $row.find('select[name="supplyName[]"]').val();
 
@@ -235,24 +218,22 @@ $(document).on('click', '.removeRowBtn', function () {
 });
 
 // When modal shows
-$('#forChargingModal').on('show.bs.modal', function () {
+$(document).on('show.bs.modal', '[data-hms-visit="outpatients"]', function () {
+    selectedSupplyIds = [];
     $("#supplyRowsContainer").empty(); // Clear old rows
-    addSupplyRow(); // Add one row initially
-    loadMedicalSupplies(); // Load supplies
+    addSupplyRowOPD(); // Add one row initially
+    loadMedicalSuppliesOPD(); // Load supplies
 
 });
 
 // When "Add Supply" button is clicked
-$(document).on('click', '#addSupplyBtn', function () {
-    addSupplyRow();
+$(document).on('click', '[data-hms-visit="outpatients"] #addSupplyBtn', function () {
+    addSupplyRowOPD();
 });
 
-// Initialize medical supplies
-$(document).ready(function () {
-    loadMedicalSupplies();
-});
 
-function saveSuppliesForOPDPatient() {
+
+function saveSuppliesForOPDPatient(button) {
     var suppliesMap = new Map();
     var stockIssue = false;
 
@@ -263,19 +244,19 @@ function saveSuppliesForOPDPatient() {
         var qtyAvailable = parseInt($row.find('input[name="qtyAvailable[]"]').val());
 
         if (!supplyId) {
-            alert("Please select a supply.");
+            HmsFeedback.field($row.find('select[name="supplyName[]"]')[0], 'Choose the supply used in this row.', true);
             stockIssue = true;
             return false; // Break loop
         }
 
         if (isNaN(qtyUsed) || qtyUsed <= 0) {
-            alert("Please enter a valid quantity used.");
+            HmsFeedback.field($row.find('input[name="qtyUsed[]"]')[0], 'Enter a quantity greater than zero.', true);
             stockIssue = true;
             return false;
         }
 
         if (qtyAvailable < qtyUsed) {
-            alert("Supply stock is not enough for one or more selected items.");
+            HmsFeedback.field($row.find('input[name="qtyUsed[]"]')[0], `Available stock: ${qtyAvailable}. Reduce the quantity used.`, true);
             stockIssue = true;
             return false;
         }
@@ -292,12 +273,12 @@ function saveSuppliesForOPDPatient() {
 
     var caseId = $('#PCaseId').val();
     if (!caseId) {
-        alert('Case ID is missing.');
+        HmsFeedback.notice('Reopen the outpatient case before saving supplies.');
         return;
     }
 
     if (suppliesMap.size === 0) {
-        alert('Please add at least one supply.');
+        HmsFeedback.notice('Add at least one supply before saving.');
         return;
     }
 
@@ -311,25 +292,24 @@ function saveSuppliesForOPDPatient() {
         Supplies: supplies
     };
 
-    $.ajax({
+    HmsFeedback.submit(button, {
         url: '/Outpatients/SaveSupplies',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(dataToSend),
         success: function (response) {
             if (response.success) {
-                alert('Supplies saved successfully!');
+                HmsFeedback.notice("Outpatient supplies saved.", "success");
                 $('#forChargingModal').modal('hide');
                 $("#supplyUsageForm")[0].reset();
-                loadMedicalSupplies(); // Refresh medical supplies list
                 loadOutPatientsPartial(); // Refresh Outpatients list
                 loadOutPatientRecentSupplies(caseId);
             } else {
-                alert(response.message);
+                HmsFeedback.notice("Unable to save the outpatient supplies.");
             }
         },
         error: function () {
-            alert('Failed to save supplies.');
+            HmsFeedback.notice('The save could not be confirmed. Check the recent supplies for this case before retrying.');
         }
     });
 }

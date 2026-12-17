@@ -13,6 +13,63 @@ namespace HospitalManagementSystem.Controllers
     public class PharmacyController : Controller
     {
         private readonly string _connectionString = ConfigurationManager.ConnectionStrings["WMS_DBConnection"].ConnectionString;
+        //public ActionResult Pharmacy()
+        //{
+        //    // Check if user is authenticated
+        //    if (Session["UserID"] == null)
+        //    {
+        //        return RedirectToAction("Login", "Login");
+        //    }
+
+        //    if (Session["CanAccessPharmacy"] == null || !(bool)Session["CanAccessPharmacy"])
+        //    {
+        //        ViewBag.AccessDenied = true;
+        //        return PartialView("_Pharmacy");
+        //    }
+
+        //    ViewBag.CanAccessPharmacy = (bool)Session["CanAccessPharmacy"];
+
+        //    List<InPatients> patientList = new List<InPatients>();
+
+        //    using (SqlConnection conn = new SqlConnection(_connectionString))
+        //    {
+        //        conn.Open();
+
+        //        string query = @"
+        //        SELECT DISTINCT
+        //            c.CaseID,
+        //            p.FirstName + ' ' + ISNULL(p.MiddleName + ' ', '') + p.LastName AS FullName
+        //        FROM Patients p
+        //        INNER JOIN (
+        //            SELECT PatientID, MAX(CaseID) AS CaseID
+        //            FROM (
+        //                SELECT PatientID, CaseID FROM IPDPatients
+        //                UNION
+        //                SELECT PatientID, CaseID FROM OPDPatients
+        //            ) c
+        //            GROUP BY PatientID
+        //        ) c ON p.PatientID = c.PatientID
+        //        WHERE p.IsOutPatient = 1";
+
+        //        using (SqlCommand cmd = new SqlCommand(query, conn))
+        //        {
+        //            using (SqlDataReader reader = cmd.ExecuteReader())
+        //            {
+        //                while (reader.Read())
+        //                {
+        //                    patientList.Add(new InPatients
+        //                    {
+        //                        CaseID = reader.GetInt32(reader.GetOrdinal("CaseID")),
+        //                        FullName = reader.GetString(reader.GetOrdinal("FullName"))
+        //                    });
+        //                }
+        //            }
+        //        }
+        //    }
+
+        //    return PartialView("_Pharmacy", patientList);
+        //}
+
         public ActionResult Pharmacy()
         {
             // Check if user is authenticated
@@ -36,20 +93,23 @@ namespace HospitalManagementSystem.Controllers
                 conn.Open();
 
                 string query = @"
-                SELECT DISTINCT
-                    c.CaseID,
-                    p.FirstName + ' ' + ISNULL(p.MiddleName + ' ', '') + p.LastName AS FullName
-                FROM Patients p
-                INNER JOIN (
-                    SELECT PatientID, MAX(CaseID) AS CaseID
-                    FROM (
-                        SELECT PatientID, CaseID FROM IPDPatients
-                        UNION
-                        SELECT PatientID, CaseID FROM OPDPatients
-                    ) c
-                    GROUP BY PatientID
-                ) c ON p.PatientID = c.PatientID
-                WHERE p.HasSupply = 1";
+                    SELECT DISTINCT
+                        c.CaseID,
+                        p.FirstName + ' ' + ISNULL(p.MiddleName + ' ', '') + p.LastName AS FullName
+                    FROM Patients p
+                    INNER JOIN (
+                        SELECT PatientID, MAX(CaseID) AS CaseID
+                        FROM (
+                            SELECT PatientID, CaseID FROM IPDPatients
+                            UNION
+                            SELECT PatientID, CaseID FROM OPDPatients
+                        ) c
+                        GROUP BY PatientID
+                    ) c ON p.PatientID = c.PatientID
+                    INNER JOIN Pharmacy ph ON ph.CaseID = c.CaseID
+                    WHERE ph.IsMedicineGiven = 0
+                       OR (p.IsOutPatient = 1 AND ph.IsMedicineGiven = 1)
+                ";
 
                 using (SqlCommand cmd = new SqlCommand(query, conn))
                 {
@@ -69,6 +129,7 @@ namespace HospitalManagementSystem.Controllers
 
             return PartialView("_Pharmacy", patientList);
         }
+
 
         public ActionResult GetPatientByCaseId(int caseId)
         {

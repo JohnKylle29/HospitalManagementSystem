@@ -1,0 +1,92 @@
+@model HospitalManagementSystem.Models.CollectionsReport
+@{
+    ViewBag.Title = "Collections Report";
+    ViewBag.WorkspaceTitle = "Collections Report";
+    ViewBag.ActiveSection = "billing";
+}
+
+<section class="hms-report" aria-labelledby="hms-collections-title">
+    <header class="hms-report-header">
+        <div>
+            <a class="hms-report-controls load-content" href="@Url.Action("Index", "Dashboard")"
+               data-url="@Url.Action("Billing", "Billing")" data-section="billing">
+                <i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Billing
+            </a>
+            <h1 id="hms-collections-title">Collections Report</h1>
+        </div>
+        @if (Model.ErrorMessage == null)
+        {
+            <button type="button" class="btn btn-outline-secondary hms-report-controls" onclick="window.print()">
+                <i class="bi bi-printer" aria-hidden="true"></i> Print report
+            </button>
+        }
+    </header>
+
+    <form class="hms-report-filters hms-report-controls" method="get" action="@Url.Action("Collections", "Billing")" aria-label="Filter collections by date">
+        <div>
+            <label class="form-label" for="collections-from">From</label>
+            <input class="form-control" type="date" id="collections-from" name="fromDate" value="@Model.FromDate" required>
+        </div>
+        <div>
+            <label class="form-label" for="collections-to">To</label>
+            <input class="form-control" type="date" id="collections-to" name="toDate" value="@Model.ToDate" required>
+        </div>
+        <button class="btn btn-primary" type="submit">Apply dates</button>
+        <a class="btn btn-outline-secondary" href="@Url.Action("Collections", "Billing")">Today</a>
+    </form>
+
+    @if (Model.ErrorMessage != null)
+    {
+        <p class="hms-notice hms-notice--error" role="alert">@Model.ErrorMessage</p>
+    }
+    else
+    {
+        <p class="hms-report-period">
+            Payments from <time datetime="@Model.FromDate">@Model.FromDate</time> through <time datetime="@Model.ToDate">@Model.ToDate</time>
+        </p>
+        <dl class="hms-summary-grid hms-report-summary" aria-label="Collections totals">
+            <div class="hms-summary-card hms-summary-ready">
+                <dt>Total collected</dt>
+                <dd><strong>&#8369;@Model.TotalCollected.ToString("N2")</strong></dd>
+            </div>
+            <div class="hms-summary-card">
+                <dt>Payments recorded</dt>
+                <dd><strong>@Model.Payments.Count.ToString("N0")</strong></dd>
+            </div>
+        </dl>
+
+        if (Model.Payments.Count == 0)
+        {
+            <p class="hms-state">No payments were recorded for these dates.</p>
+        }
+        else
+        {
+            <div class="table-responsive hms-report-table">
+                <table class="table hms-table mb-0 align-middle">
+                    <caption class="visually-hidden">Payments recorded during the selected dates</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Payment date and time</th>
+                            <th scope="col">Case ID</th>
+                            <th scope="col">Patient name</th>
+                            <th scope="col">Recorded amount</th>
+                            <th scope="col">Recorded by</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var payment in Model.Payments)
+                        {
+                            <tr>
+                                <td>@payment.PaidDate.ToString("MMM dd, yyyy h:mm tt")</td>
+                                <td>@payment.CaseID</td>
+                                <td>@payment.PatientName</td>
+                                <td>&#8369;@payment.Amount.ToString("N2")</td>
+                                <td>@payment.RecordedBy</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    }
+</section>

@@ -1,20 +1,8 @@
-﻿// Load Partial View
-function loadPatientsPartial() {
-    $.ajax({
-        url: '/Patients/Patients',
-        type: 'GET',
-        success: function (data) {
-            $("#patientsTableContainer").html(data);
-            disableOPDButtons();  // Disable OPD buttons after loading
-        },
-        error: function () {
-            alert("Error loading patient records.");
-        }
-    });
-}
+// Load Partial View
+function loadPatientsPartial() { return HmsWorkspace.refresh("#patientsTableContainer", "/Patients/Patients"); }
 
 // Save Patient Function
-function savePatient() {
+function savePatient(button) {
     var form = document.getElementById("addPatientForm");
 
     if (!form.reportValidity()) return;  // Ensure form is valid
@@ -23,7 +11,8 @@ function savePatient() {
     var civilStatus = $("#civilStatus").val();
 
     if (!gender || !civilStatus) {
-        alert("Please select a valid Gender and Civil Status.");
+        if (!gender) HmsFeedback.field(form.querySelector('#gender'), 'Select a gender.', true);
+        if (!civilStatus) HmsFeedback.field(form.querySelector('#civilStatus'), 'Select a civil status.', Boolean(gender));
         return;
     }
 
@@ -36,7 +25,7 @@ function savePatient() {
     });
 
     if (complains.length === 0) {
-        alert("Please add at least one complain.");
+        HmsFeedback.field(form.querySelector('[name="complains[]"]'), 'Enter at least one complaint before saving.', true);
         return;
     }
 
@@ -52,15 +41,18 @@ function savePatient() {
         Complains: complains.map(c => formatComplaint(c))
     };
 
-    $("#savePatientBtn").prop("disabled", true); // Disable button to prevent duplicate submissions
 
-    $.ajax({
+
+    HmsFeedback.submit(button, {
         url: '/Patients/SavePatient',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(patientData),
         success: function (response) {
-            alert(response.message);
+            const duplicateId = /^This patient already exists\. Patient ID: (\d+)$/.exec(response.message || '')?.[1];
+            HmsFeedback.result(response, 'Patient registered and complaints saved.', duplicateId
+                ? `This patient already has a record. Search for Patient ID ${duplicateId} in Patient List.`
+                : 'The patient could not be registered. Review the details and try again.');
             if (response.success) {
                 $("#addPatientModal").modal('hide');
                 $("#addPatientForm")[0].reset();
@@ -68,17 +60,15 @@ function savePatient() {
             }
         },
         error: function (xhr, status, error) {
-            console.error("Save Error:", xhr.responseText);
-            alert("An error occurred while saving the patient.");
-        },
-        complete: function () {
-            $("#savePatientBtn").prop("disabled", false); // Re-enable button
+
+            HmsFeedback.notice('Registration could not be confirmed. Check Patient List before retrying.');
         }
     });
 }
 
 // Preview Patient (Display Patient Info for Edit)
 function previewPatient(patientId) {
+    $("[data-hms-patient]").text("Patient ID: " + patientId);
     $.ajax({
         url: '/Patients/GetPatientById',
         type: 'GET',
@@ -102,6 +92,8 @@ function previewPatient(patientId) {
             $("#PcivilStatus").val(response.CivilStatus);
             $("#Paddress").val(response.Address);
             $("#PpatientId").val(response.PatientID);
+
+            loadPatientsPartial();
 
             // Clear previous complaints list
             $("#existingComplainsList").empty();
@@ -129,8 +121,8 @@ function previewPatient(patientId) {
             addEditComplainRow("editComplainRowsContainer");
         },
         error: function (xhr) {
-            console.error("Preview Error:", xhr.responseText);
-            alert("An error occurred while fetching patient data.");
+
+            HmsFeedback.notice('The patient record could not be loaded. Close this window and open the record again.');
         }
     });
 }
@@ -150,7 +142,7 @@ $(document).on('click', '#editAddComplainBtn', function () {
 });
 
 // Edit Patient (Update Patient Info)
-function editPatient(patientId) {
+function editPatient(patientId, button) {
     var newComplains = [];
     $('#editComplainRowsContainer input[name="editNewComplains[]"]').each(function () {
         var value = $(this).val().trim();
@@ -167,18 +159,19 @@ function editPatient(patientId) {
     var civilStatus = $("#PcivilStatus").val();
     var address = $("#Paddress").val().trim();
 
-    if (!firstName || !lastName || !birthDate || !age || !gender || !civilStatus || !address) {
-        let missingFields = [];
-
-        if (!firstName) missingFields.push("First Name");
-        if (!lastName) missingFields.push("Last Name");
-        if (!birthDate) missingFields.push("Birth Date");
-        if (!age) missingFields.push("Age");
-        if (!gender) missingFields.push("Gender");
-        if (!civilStatus) missingFields.push("Civil Status");
-        if (!address) missingFields.push("Address");
-
-        alert("Please fill in the following field(s):\n\n" + missingFields.join("\n"));
+    const missing = [
+        [firstName, 'PfirstName', 'Enter the patient’s first name.'],
+        [lastName, 'PlastName', 'Enter the patient’s last name.'],
+        [birthDate, 'Pdobirth', 'Enter the patient’s date of birth.'],
+        [age || !birthDate, 'Pdobirth', 'Check the date of birth to calculate the age.'],
+        [gender, 'Pgender', 'Select a gender.'],
+        [civilStatus, 'PcivilStatus', 'Select a civil status.'],
+        [address, 'Paddress', 'Enter the patient’s address.']
+    ].filter(([value]) => !value);
+    if (missing.length) {
+        missing.forEach(([, id, message], index) => {
+            HmsFeedback.field(document.getElementById(id), message, index === 0);
+        });
         return;
     }
 
@@ -195,15 +188,15 @@ function editPatient(patientId) {
         NewComplains: newComplains.map(c => formatComplaint(c))
     };
 
-    $("#editPatientBtn").prop("disabled", true); // Prevent duplicate requests
 
-    $.ajax({
+
+    HmsFeedback.submit(button, {
         url: '/Patients/EditPatient',
         type: 'POST',
         data: JSON.stringify(patient),
         contentType: 'application/json',
         success: function (response) {
-            alert(response.message);
+            HmsFeedback.result(response, 'Patient record updated.', 'The changes could not be saved. Review the details and try again.');
             if (response.success) {
                 $('#editPatientModal').modal('hide');
                 $("#patientForm")[0].reset();
@@ -211,11 +204,8 @@ function editPatient(patientId) {
             }
         },
         error: function (xhr) {
-            console.error("Edit Error:", xhr.responseText);
-            alert("An error occurred while editing the patient.");
-        },
-        complete: function () {
-            $("#editPatientBtn").prop("disabled", false);
+
+            HmsFeedback.notice('The update could not be confirmed. Reopen the record to check its current details.');
         }
     });
 }
@@ -226,20 +216,20 @@ function saveOPD(patientId, btn) {
         PatientId: patientId
     };
 
-    $.ajax({
+    HmsFeedback.submit(btn, {
         url: '/Patients/SaveOPD',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(opdData),
         success: function (response) {
-            alert(response.message);
+            HmsFeedback.result(response, "Outpatient visit started.", "Unable to start the outpatient visit.");
             if (response.success) {
                 loadPatientsPartial();  // Reload or update OPD records if needed
             }
         },
         error: function (xhr, status, error) {
-            console.error("Save OPD Error:", xhr.responseText);
-            alert("An error occurred while saving the OPD data.");
+
+            HmsFeedback.notice('The visit could not be confirmed. Check the Outpatients list before retrying.');
         }
     });
 }
@@ -260,7 +250,7 @@ $(document).on('click', '.removeComplainBtn', function () {
 });
 
 // Add default complain row when modal is opened
-$('#addPatientModal').on('show.bs.modal', function () {
+$(document).on('show.bs.modal', '#addPatientModal', function () {
     $('#complainRowsContainer').empty();
     addComplainRow('complainRowsContainer');
 });

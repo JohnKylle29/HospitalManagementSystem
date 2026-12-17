@@ -1,52 +1,51 @@
-﻿$(document).ready(function () {
-    console.log("jQuery is loaded, and the script is running.");
+(() => {
+    const form = document.getElementById('registrationForm');
+    const feedback = document.getElementById('hms-auth-feedback');
 
-    $("#registrationForm").submit(function (event) {
-        event.preventDefault(); // Prevent default form submission
-        console.log("Form submitted.");
-
-        var form = this;
-        if (!form.checkValidity()) {
-            form.reportValidity();
+    form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (!form.checkValidity()) return;
+        const password = document.getElementById('password').value;
+        const confirmation = document.getElementById('confirm-password');
+        if (password !== confirmation.value) {
+            HmsFeedback.field(confirmation, 'Enter the same password in both fields.', true);
             return;
         }
 
-        var password = $("#password").val();
-        var confirmPassword = $("#confirm-password").val();
+        const end = HmsFeedback.begin(form.querySelector('[type="submit"]'));
+        if (!end) return;
+        feedback.replaceChildren();
+        let created = false;
+        try {
+            const result = await $.ajax({
+                url: '/Registration/SaveUser',
+                type: 'POST',
+                contentType: 'application/json',
+                headers: { RequestVerificationToken: form.elements.__RequestVerificationToken.value },
+                data: JSON.stringify({
+                    FullName: $('#fullname').val(),
+                    Username: $('#username').val(),
+                    Email: $('#email').val(),
+                    Password: password,
+                    Department: $('#department').val()
+                })
+            });
 
-        if (password !== confirmPassword) {
-            alert("Passwords do not match.");
-            return;
-        }
-
-        var userData = {
-            FullName: $("#fullname").val(),
-            Username: $("#username").val(),
-            Email: $("#email").val(),
-            Password: password,
-            Department: $("#department").val()
-        };
-
-        console.log("User data being sent:", userData);
-
-        $.ajax({
-            url: '/Registration/SaveUser', // Controller endpoint
-            type: 'POST',
-            contentType: 'application/json',
-            data: JSON.stringify(userData),
-            success: function (response) {
-                console.log("AJAX success response:", response);
-                if (response.success) {
-                    alert(response.message);
-                    window.location.href = "/Login/Login"; // Redirect to login page
-                } else {
-                    alert("Error: " + response.message);
+            if (result.success) {
+                created = true;
+                try {
+                    sessionStorage.setItem('hms-registration-complete', '1');
+                } catch {
+                    // Continue to sign-in when session storage is disabled.
                 }
-            },
-            error: function (xhr, status, error) {
-                console.error("AJAX error:", xhr.responseText);
-                alert("An error occurred: " + xhr.responseText);
+                window.location.assign('/Login/Login');
+            } else if (!HmsFeedback.showFieldErrors(form, result.errors)) {
+                HmsFeedback.notice(result.message || 'The account could not be created. Try again.', 'error', feedback);
             }
-        });
+        } catch {
+            HmsFeedback.notice('Account creation could not be confirmed. Try signing in with the username you just entered.', 'error', feedback);
+        } finally {
+            if (!created) end();
+        }
     });
-});
+})();

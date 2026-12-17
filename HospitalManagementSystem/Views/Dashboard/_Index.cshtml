@@ -1,34 +1,85 @@
-﻿@{ Layout = "~/Views/Shared/_Layout.cshtml";
-    ViewBag.Title = "Dashboard"; }
+@model HospitalManagementSystem.Models.DashboardSummary
 
-<div class="dashboard-container">
-    <h1>Welcome to the Dashboard</h1>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Dashboard";
+    var patients = true.Equals(Session["CanAccessPatients"]);
+    var pharmacy = true.Equals(Session["CanAccessPharmacy"]);
+    var billing = true.Equals(Session["CanAccessBilling"]);
+    var administrator = string.Equals(Session["Role"] as string, "Administrator", StringComparison.Ordinal);
+    var modules = new[]
+    {
+        new { Allowed = patients, Name = "Patient List", Description = "Register patients and start outpatient visits.", Icon = "person-vcard", Controller = "Patients" },
+        new { Allowed = patients, Name = "Outpatients", Description = "View outpatient cases and admit patients.", Icon = "person-walking", Controller = "Outpatients" },
+        new { Allowed = patients, Name = "Inpatients", Description = "Record care and manage discharge.", Icon = "hospital", Controller = "Inpatients" },
+        new { Allowed = pharmacy, Name = "Pharmacy", Description = "Review and mark supplies as dispensed.", Icon = "capsule", Controller = "Pharmacy" },
+        new { Allowed = pharmacy, Name = "Inventory", Description = "Manage supply prices and stock.", Icon = "box-seam", Controller = "Inventory" },
+        new { Allowed = billing, Name = "Billing", Description = "Review case charges and record payments.", Icon = "receipt", Controller = "Billing" },
+        new { Allowed = administrator, Name = "Users", Description = "Manage accounts and module access.", Icon = "people", Controller = "Users" }
+    };
+}
 
-    <div class="stats-section">
-        <div class="stat-card">
-            <div class="stat-icon"><i class="bi bi-people"></i></div>
-            <div class="stat-info">
-                <h3>@ViewBag.TotalPatients</h3>
-                <p>Total Patients</p>
+<section class="hms-dashboard" aria-labelledby="dashboard-title">
+    <header class="hms-dashboard-header">
+        <h1 id="dashboard-title">Dashboard</h1>
+    </header>
+
+    @* Patient totals are available to every signed-in user. Module shortcuts use their existing access rules. *@
+    @if (Model != null)
+    {
+        <dl class="hms-summary-grid" aria-label="Dashboard summary">
+            <div class="hms-summary-card">
+                <dt>Registered patients</dt>
+                <dd><strong>@Model.RegisteredPatients.ToString("N0")</strong><small>All patient records</small></dd>
             </div>
+            <div class="hms-summary-card">
+                <dt>Currently in OPD</dt>
+                <dd><strong>@Model.CurrentOutpatients.ToString("N0")</strong><small>Active outpatient visits</small></dd>
+            </div>
+            <div class="hms-summary-card">
+                <dt>Currently in IPD</dt>
+                <dd><strong>@Model.CurrentInpatients.ToString("N0")</strong><small>Patients currently admitted</small></dd>
+            </div>
+            <div class="hms-summary-card hms-summary-ready">
+                <dt>Ready for discharge</dt>
+                <dd><strong>@Model.ReadyForDischarge.ToString("N0")</strong><small>Paid and awaiting discharge</small></dd>
+            </div>
+            @if (billing)
+            {
+                <div class="hms-summary-card">
+                    <dt>Total sales today</dt>
+                    @if (Model.TotalSalesToday.HasValue)
+                    {
+                        <dd><strong>&#8369;@Model.TotalSalesToday.Value.ToString("N2")</strong><small>Payments collected today</small></dd>
+                    }
+                    else
+                    {
+                        <dd><strong>Unavailable</strong><small>Refresh the Dashboard to try again</small></dd>
+                    }
+                </div>
+            }
+        </dl>
+    }
+    else
+    {
+        <p class="hms-state" role="status">Patient totals are temporarily unavailable. Refresh the Dashboard to try again.</p>
+    }
+
+    @if (modules.Any(module => module.Allowed))
+    {
+        <div class="hms-module-grid">
+            @foreach (var module in modules.Where(item => item.Allowed))
+            {
+                <a class="hms-module-card load-content" href="#" data-url="@Url.Action(module.Controller, module.Controller)" data-section="@module.Controller.ToLowerInvariant()">
+                    <span class="hms-module-icon"><i class="bi bi-@module.Icon" aria-hidden="true"></i></span>
+                    <span><strong>@module.Name</strong><small>@module.Description</small></span>
+                    <i class="bi bi-arrow-right hms-module-arrow" aria-hidden="true"></i>
+                </a>
+            }
         </div>
-        @*<div class="stat-card">
-            <div class="stat-icon"><i class="bi bi-calendar-check"></i></div>
-            <div class="stat-info">
-                <h3>@ViewBag.AppointmentsToday</h3>
-                <p>Appointments Today</p>
-            </div>
-        </div>*@
-    </div>
-
-    @*<div class="recent-activity">
-            <h2>Recent Activity</h2>
-            <ul>
-                @foreach (var activity in ViewBag.RecentActivities)
-                {
-                    <li>@activity</li>
-                }
-            </ul>
-        </div>*@
-</div>
-
+    }
+    else
+    {
+        <p class="hms-state">Your account has no assigned modules.</p>
+    }
+</section>

@@ -1,176 +1,78 @@
-﻿// Load Partial View
-function loadBillingPartial() {
-    $.ajax({
-        url: '/Billing/Billing',
-        type: 'GET',
-        success: function (data) {
-            $("#billingTableContainer").html(data);
-        },
-        error: function () {
-            alert("Error loading billing records.");
-        }
+let billingListRefresh = Promise.resolve(false);
+
+// Refresh the list with its current filter. Queue it behind any refresh already in progress.
+function loadBillingList(checkbox = document.getElementById('showAllBillingRecords')) {
+    billingListRefresh = billingListRefresh.then(() => {
+        if (!checkbox?.isConnected) return false;
+        const url = new URL(checkbox.dataset.billingUrl, window.location.href);
+        url.searchParams.set('showAll', String(checkbox.checked));
+        return HmsWorkspace.refresh('#billingTableContainer', url.href);
     });
+    return billingListRefresh;
 }
 
-// Preview IPD Patient and Latest Complaint by CaseId
+// Keep the checkbox selected after a successful refresh and restore its previous value on failure.
+$(document).on('change', '#showAllBillingRecords', async function () {
+    const list = document.getElementById('billingTableContainer');
+    this.disabled = true;
+    list.setAttribute('aria-busy', 'true');
+    try {
+        if (!await loadBillingList(this) && this.isConnected) {
+            this.checked = document.getElementById('billingTableContainer').dataset.showAll === 'true';
+        }
+    } finally {
+        this.disabled = false;
+        list.removeAttribute('aria-busy');
+        if (this.isConnected && (document.activeElement === document.body || document.activeElement === document.getElementById('content-area'))) {
+            this.focus();
+        }
+    }
+});
+
+// Open the existing charge details for the selected case.
 function previewPatientInBilling(caseId) {
+    HmsWorkspace.showSupplyCase('Billing', caseId);
+}
+
+// Record payment through the existing workflow and update the selected billing list afterward.
+async function savePAID(button) {
+    const modal = button.closest('.modal');
+    const caseId = modal.querySelector('#PCaseId').value;
     if (!caseId) {
-        alert("No Case ID provided.");
+        HmsFeedback.notice('Reopen the billing case before recording payment.');
         return;
     }
 
-    // Set the hidden field value for saving later
-    $('#PCaseId').val(caseId);
-
-    $.ajax({
-        url: '/Billing/GetPatientByCaseId',
-        type: 'GET',
-        data: { caseId: caseId },
-        success: function (response) {
-            if (response) {
-                $("#PfirstName").val(response.FirstName || "");
-                $("#PmiddleName").val(response.MiddleName || "");
-                $("#PlastName").val(response.LastName || "");
-
-                loadPatientSupplyUsedInBilling(caseId);
-
-            } else {
-                $("#PfirstName").val("");
-                $("#PmiddleName").val("");
-                $("#PlastName").val("");
-            }
-        },
-        error: function () {
-            $("#PfirstName").val("");
-            $("#PmiddleName").val("");
-            $("#PlastName").val("");
+    const end = HmsFeedback.begin(button);
+    if (!end) return;
+    try {
+        const payment = await $.get('/Billing/CheckIfAlreadyPaid', { caseId });
+        if (payment.isPaid) {
+            HmsFeedback.notice('Payment has already been recorded for this case.', 'info');
+            await loadBillingList();
+            return;
         }
-    });
-}
 
-// Declare globally so savePAID() can access it
-var currentGrandTotal = 0;
-
-function loadPatientSupplyUsedInBilling(caseId) {
-    $.ajax({
-        url: '/Billing/GetPatientSupplyUsed',
-        type: 'GET',
-        data: { caseId: caseId },
-        success: function (supplies) {
-            var $list = $('#recentSupplyList');
-            $list.empty();
-
-            if (supplies.length === 0) {
-                $('#noRecentSupplies').show();
-                return;
-            }
-
-            $('#noRecentSupplies').hide();
-
-            currentGrandTotal = 0; // Reset before summing
-
-            supplies.forEach(function (supply) {
-                const price = parseFloat(supply.Price).toFixed(2);
-                const total = (supply.Quantity * price).toFixed(2);
-                currentGrandTotal += parseFloat(total);
-
-                var item = `
-                    <li class="list-group-item d-flex align-items-center px-2 bg-light">
-                        <div class="col-3 fw-semibold">${supply.SupplyName}</div>
-                        <div class="col-2 text-center fw-semibold">${supply.Quantity}</div>
-                        <div class="col-2 text-center text-success fw-bold">₱${price}</div>
-                        <div class="col-2 text-center text-primary fw-bold">₱${total}</div>
-                        <div class="col-3 text-end text-muted small fw-semibold">${supply.DateSupplied}</div>
-                    </li>
-                `;
-
-                $list.append(item);
-            });
-
-            var totalRow = `
-                <li class="list-group-item d-flex align-items-center px-2 bg-warning-subtle border-top border-dark">
-                    <div class="col-3 fw-bold text-dark">TOTAL</div>
-                    <div class="col-2"></div>
-                    <div class="col-2"></div>
-                    <div class="col-2 text-center text-dark fw-bold">₱${currentGrandTotal.toFixed(2)}</div>
-                    <div class="col-3"></div>
-                </li>
-            `;
-            console.log("Appending total row: ₱" + currentGrandTotal.toFixed(2));
-            $list.append(totalRow);
-        },
-        error: function () {
-            console.log("Error while fetching supply list.");
-            $('#recentSupplyList').empty();
-            $('#noRecentSupplies').show().text('Error retrieving supplies.');
+        const dispensing = await $.get('/Billing/CheckMedicineGivenStatus', { caseId });
+        if (!dispensing.success) {
+            HmsFeedback.notice('Dispensing status could not be verified. Reopen the case before trying payment again.');
+            return;
         }
-    });
-}
+        if (!dispensing.isGiven) {
+            HmsFeedback.notice('Supplies haven’t been marked as dispensed. Ask Pharmacy to confirm dispensing before recording payment.', 'info');
+            return;
+        }
 
-function savePAID() {
-    var caseId = $('#PCaseId').val();
-
-    if (!caseId) {
-        alert("Case ID is missing.");
-        return;
+        const response = await $.get('/Billing/savePAIDPatient', {
+            caseId,
+            totalPrice: Number(button.dataset.totalPrice)
+        });
+        HmsFeedback.result(response, 'Payment recorded.', 'Unable to record the payment.');
+        if (response.success) $(modal).modal('hide');
+        await loadBillingList();
+    } catch {
+        HmsFeedback.notice('Unable to complete the payment request. Reopen the case to check its status.');
+    } finally {
+        end();
     }
-
-    // Step 0: Check if patient is already marked as paid
-    $.ajax({
-        url: '/Billing/CheckIfAlreadyPaid',
-        type: 'GET',
-        data: { caseId: caseId },
-        success: function (res) {
-            if (res.isPaid) {
-                alert("This patient has already been marked as paid.");
-                return;
-            }
-
-            // Step 1: Check if medicine was given
-            $.ajax({
-                url: '/Billing/CheckMedicineGivenStatus',
-                type: 'GET',
-                data: { caseId: caseId },
-                success: function (response) {
-                    if (!response.success) {
-                        alert("Error: " + (response.message || "Unable to verify medicine status."));
-                        return;
-                    }
-
-                    if (!response.isGiven) {
-                        alert("Please confirm with the pharmacist whether the supplies have been given to the patient (CaseID: " + caseId + "), and advise them to click 'DONE' on that record before proceeding with this process.");
-                        return;
-                    }
-
-                    // Step 2: Proceed with marking as paid
-                    $.ajax({
-                        url: '/Billing/savePAIDPatient',
-                        type: 'GET',
-                        data: {
-                            caseId: caseId,
-                            totalPrice: currentGrandTotal
-                        },
-                        success: function (response) {
-                            if (response.success) {
-                                alert("Patient is Paid");
-                                $('#forSupplyUsedListModal').modal('hide');
-                            } else {
-                                alert("Something went wrong: " + (response.message || ""));
-                            }
-                        },
-                        error: function () {
-                            alert("Failed to mark the patient as paid.");
-                        }
-                    });
-
-                },
-                error: function () {
-                    alert("Failed to validate medicine status.");
-                }
-            });
-        },
-        error: function () {
-            alert("Failed to verify discharge status.");
-        }
-    });
 }

@@ -136,6 +136,11 @@
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="App_Start\FilterConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\ValidateAccountRequestAttribute.cs" />
+    <Compile Include="Models\AccountIdentity.cs" />
+    <Compile Include="Models\BillingCase.cs" />
+    <Compile Include="Models\CollectionsReport.cs" />
+    <Compile Include="Models\DashboardSummary.cs" />
     <Compile Include="Controllers\BillingController.cs" />
     <Compile Include="Controllers\DashboardController.cs" />
     <Compile Include="Controllers\InpatientsController.cs" />
@@ -156,6 +161,7 @@
     <Compile Include="Models\Complains.cs" />
     <Compile Include="Models\Diagnosis.cs" />
     <Compile Include="Models\Inventory.cs" />
+    <Compile Include="Models\InventoryStockReport.cs" />
     <Compile Include="Models\InPatients.cs" />
     <Compile Include="Models\IPDPatientDetails.cs" />
     <Compile Include="Models\MedicalSupply.cs" />
@@ -177,7 +183,9 @@
     <Content Include="Content\css\patientStyle.css" />
     <Content Include="Content\css\pharmacyStyle.css" />
     <Content Include="Content\css\style.css" />
+    <Content Include="Content\css\hms.css" />
     <Content Include="Content\img\default-avatar.jpg" />
+    <Content Include="Content\img\hms-mark.png" />
     <Content Include="Content\js\billingScript.js" />
     <Content Include="Content\js\patientScript.js" />
     <Content Include="Content\js\script.js" />
@@ -198,6 +206,8 @@
     <Content Include="Scripts\jquery.validate.unobtrusive.js" />
     <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
     <Content Include="Scripts\js\Billing.js" />
+    <Content Include="Scripts\js\HmsFeedback.js" />
+    <Content Include="Scripts\js\HmsWorkspace.js" />
     <Content Include="Scripts\js\Inpatient.js" />
     <Content Include="Scripts\js\Inventory.js" />
     <Content Include="Scripts\js\Login.js" />
@@ -228,9 +238,11 @@
     <Content Include="Views\Users\_Users.cshtml" />
     <Content Include="Views\Outpatients\_Outpatients.cshtml" />
     <Content Include="Views\Inventory\_Inventory.cshtml" />
+    <Content Include="Views\Inventory\StockReport.cshtml" />
     <Content Include="Views\Inpatients\_Inpatients.cshtml" />
     <Content Include="Views\Pharmacy\_Pharmacy.cshtml" />
     <Content Include="Views\Billing\_Billing.cshtml" />
+    <Content Include="Views\Billing\Collections.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />

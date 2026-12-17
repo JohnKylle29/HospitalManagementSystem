@@ -26,7 +26,7 @@ namespace HospitalManagementSystem.Controllers
                     conn.Open();
 
                     string query = @"SELECT UserID, Username, Password, FullName, Department, ProfilePicture,
-                                            CanAccessPatients, CanAccessPharmacy, CanAccessBilling, CanAccessStaff, CanAccessUsers, Role
+                                            CanAccessPatients, CanAccessPharmacy, CanAccessBilling, CanAccessUsers, Role
                                      FROM Users WHERE Username = @Username";
 
                     using (SqlCommand cmd = new SqlCommand(query, conn))
@@ -46,11 +46,11 @@ namespace HospitalManagementSystem.Controllers
 
                                 // Get access permissions
                                 bool canAccessPatients = !reader.IsDBNull(6) && reader.GetBoolean(6);
-                                bool CanAccessPharmacy = !reader.IsDBNull(6) && reader.GetBoolean(7);
-                                bool CanAccessBilling = !reader.IsDBNull(6) && reader.GetBoolean(8);
-                                bool canAccessStaff = !reader.IsDBNull(7) && reader.GetBoolean(9);
-                                bool canAccessUsers = !reader.IsDBNull(8) && reader.GetBoolean(10);
-                                string role = reader.IsDBNull(9) ? "User" : reader.GetString(11); // Get role from DB
+                                bool CanAccessPharmacy = !reader.IsDBNull(7) && reader.GetBoolean(7);
+                                bool CanAccessBilling = !reader.IsDBNull(8) && reader.GetBoolean(8);
+                                //bool canAccessStaff = !reader.IsDBNull(7) && reader.GetBoolean(9);
+                                bool canAccessUsers = !reader.IsDBNull(9) && reader.GetBoolean(9);
+                                string role = reader.IsDBNull(10) ? "User" : reader.GetString(10); // Get role from DB
 
                                 if (BCrypt.Net.BCrypt.Verify(Password, dbPassword)) // Check password
                                 {
@@ -66,7 +66,7 @@ namespace HospitalManagementSystem.Controllers
                                     Session["CanAccessPatients"] = canAccessPatients;
                                     Session["CanAccessPharmacy"] = CanAccessPharmacy;
                                     Session["CanAccessBilling"] = CanAccessBilling;
-                                    Session["CanAccessStaff"] = canAccessStaff;
+                                    //Session["CanAccessStaff"] = canAccessStaff;
                                     Session["CanAccessUsers"] = canAccessUsers;
 
                                     return Json(new { success = true, message = "Login successful!" });

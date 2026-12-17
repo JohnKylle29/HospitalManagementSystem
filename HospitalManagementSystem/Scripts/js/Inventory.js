@@ -1,42 +1,28 @@
-﻿// Load Partial View when submenu is clicked
-function loadInvetoryPartial() {
-    $.ajax({
-        url: '/Inventory/Inventory',  // Corrected the URL here to match the action in the controller
-        type: 'GET',
-        success: function (data) {
-            $("#InventoryTableContainer").html(data);  // Fill the container with the returned partial view content
-        },
-        error: function () {
-            alert("Error loading Inventory records.");
-        }
-    });
-}
-function formatPrice() {
-    var priceInput = document.getElementById('supplyPrice');
+// Load Partial View when submenu is clicked
+function loadInvetoryPartial() { return HmsWorkspace.refresh("#InventoryTableContainer", "/Inventory/Inventory"); }
+function formatPrice(priceInput) {
     var value = parseFloat(priceInput.value);
-    if (!isNaN(value)) {
+    if (priceInput.validity.valid && Number.isFinite(value)) {
         priceInput.value = value.toFixed(2); // always two decimal places
-    } else {
-        priceInput.value = "0.00"; // default if invalid
     }
+}
+
+function validateSupply(form, quantityInput) {
+    if (!form.reportValidity()) return false;
+    const text = quantityInput.value.trim();
+    const quantity = Number(text);
+    if (!/^[+-]?\d+$/.test(text) || quantity < -2147483648 || quantity > 2147483647) {
+        HmsFeedback.field(quantityInput, 'Enter a whole-number quantity, such as 10.', true);
+        return false;
+    }
+    return true;
 }
 
 // Save Supply Function
-function saveSupply() {
+function saveSupply(button) {
     var form = document.getElementById("addSupplyForm");
 
-    if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-    }
-
-    var price = $("#supplyPrice").val();
-    var supplyqty = $("#supplyQty").val();
-
-    if (!price || !supplyqty) {
-        alert("Please provide a valid Price and Quantity for the supply.");
-        return;
-    }
+    if (!validateSupply(form, document.getElementById('supplyQty'))) return;
 
     var supplyData = {
         SupplyName: $("#supplyName").val(),
@@ -45,27 +31,26 @@ function saveSupply() {
     };
 
 
-    //$("#savePatientBtn").prop("disabled", true); // Disable button to prevent duplicate submissions
-
-    $.ajax({
+    HmsFeedback.submit(button, {
         url: '/Inventory/SaveSupply',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(supplyData),
         success: function (response) {
-            alert(response.message);
+            if (!response.success && response.message === 'Supply name already exists.') {
+                HmsFeedback.field(document.getElementById('supplyName'), 'This name is already in Inventory. Edit the existing item to change its price or stock.', true);
+                return;
+            }
+            HmsFeedback.result(response, 'Supply added to Inventory.', 'The supply could not be added. Review the details and try again.');
             if (response.success) {
                 $("#addSupplyModal").modal('hide');
                 $("#addSupplyForm")[0].reset();
+
                 loadInvetoryPartial();
             }
         },
-        error: function (xhr, status, error) {
-            console.error("Save Error:", xhr.responseText);
-            alert("An error occurred while saving the Inventory.");
-        },
-        complete: function () {
-            //$("#savePatientBtn").prop("disabled", false); // Re-enable button
+        error: function () {
+            HmsFeedback.notice('The new supply could not be confirmed. Check Inventory before retrying.');
         }
     });
 }
@@ -80,44 +65,46 @@ function previewSupply(supplyId) {
             if (response.success) {
                 const supply = response.data;
                 $('#MSupplyId').val(supply.SupplyID);
-                $('#editSupplyModal #supplyName').val(supply.SupplyName);
-                $('#editSupplyModal #supplyPrice').val(supply.SupplyPrice);
-                $('#editSupplyModal #supplyQty').val(supply.SupplyQty);
+                $('#editSupplyModal #edit-supplyName').val(supply.SupplyName);
+                $('#editSupplyModal #edit-supplyPrice').val(supply.SupplyPrice);
+                $('#editSupplyModal #edit-supplyQty').val(supply.SupplyQty);
             } else {
-                alert(response.message || "Failed to load supply data.");
+                HmsFeedback.notice("Unable to load the supply.");
             }
         },
         error: function () {
-            alert("Error retrieving supply data.");
+            HmsFeedback.notice("Error retrieving supply data.");
         }
     });
 }
 
 // Function to save edited supply data
-function editSupply(supplyId) {
+function editSupply(supplyId, button) {
+    const form = document.getElementById('editSupplyForm');
+    if (!validateSupply(form, document.getElementById('edit-supplyQty'))) return;
     const updatedSupply = {
         SupplyID: supplyId,
-        SupplyName: $('#editSupplyModal #supplyName').val(),
-        SupplyPrice: parseFloat($('#editSupplyModal #supplyPrice').val()),
-        SupplyQty: parseInt($('#editSupplyModal #supplyQty').val())
+        SupplyName: $('#editSupplyModal #edit-supplyName').val(),
+        SupplyPrice: parseFloat($('#editSupplyModal #edit-supplyPrice').val()),
+        SupplyQty: parseInt($('#editSupplyModal #edit-supplyQty').val())
     };
 
-    $.ajax({
+    HmsFeedback.submit(button, {
         url: '/Inventory/UpdateSupply',
         type: 'POST',
         data: updatedSupply,
         success: function (response) {
             if (response.success) {
-                alert(response.message || "Supply updated successfully!");
+                HmsFeedback.notice('Supply details updated.', 'success');
                 $('#editSupplyModal').modal('hide');
                 $("#editSupplyForm")[0].reset();
                 loadInvetoryPartial();
             } else {
-                alert(response.message || "Failed to update supply.");
+                HmsFeedback.notice('The supply changes could not be saved. Review the details and try again.');
             }
         },
         error: function () {
-            alert("Error updating supply.");
+            HmsFeedback.notice('The update could not be confirmed. Reopen the supply to check its current details.');
         }
     });
 }

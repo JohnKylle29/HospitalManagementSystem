@@ -1,36 +1,23 @@
-﻿
+
 // Function to Reload the Users Partial View
-function loadUsersPartial() {
-    $.ajax({
-        url: '/Users/Users', // Action that returns the Partial View
-        type: 'GET',
-        success: function (data) {
-            $("#usersTableContainer").html(data); // Replace content
-        },
-        error: function () {
-            alert("Error loading user records.");
-        }
-    });
-}
+function loadUsersPartial() { return HmsWorkspace.refresh("#usersTableContainer", "/Users/Users"); }
 
 // Delete user Function
-function deleteUser(userId) {
-    if (confirm("Are you sure you want to delete this user?")) {
-        $.ajax({
-            url: '/Users/DeleteUser',
-            type: 'POST',
-            data: { userId: userId },
-            success: function (response) {
-                alert(response.message);
-                if (response.success) {
-                    loadUsersPartial(); // Refresh the page after deletion
-                }
-            },
-            error: function () {
-                alert('An error occurred while deleting the user.');
-            }
-        });
-    }
+async function deleteUser(userId, button) {
+    const name = button.dataset.recordName || `user #${userId}`;
+    if (!await HmsFeedback.confirmAction({ title: 'Delete user?', message: `Delete ${name} from the user list?`, action: 'Delete user', danger: true })) return;
+    HmsFeedback.submit(button, {
+        url: '/Users/DeleteUser',
+        type: 'POST',
+        data: { userId: userId },
+        success: function (response) {
+            HmsFeedback.result(response, 'User deleted.', 'Unable to delete the user.');
+            if (response.success) loadUsersPartial();
+        },
+        error: function () {
+            HmsFeedback.notice('Unable to delete the user.');
+        }
+    });
 }
 
 function previewUser(userId) {
@@ -51,13 +38,15 @@ function previewUser(userId) {
 
         },
         error: function () {
-            alert("An error occurred while fetching user data.");
+            HmsFeedback.notice("An error occurred while fetching user data.");
         }
     });
 }
 
 // Edit User Function (Update Record)
-function editUser(userId) {
+function editUser(userId, button) {
+    const form = document.getElementById('userForm');
+    if (!form.reportValidity()) return;
     var user = {
         UserID: userId, // Add UserID for update functionality
         FullName: $("#UfullName").val(),
@@ -68,25 +57,26 @@ function editUser(userId) {
     };
 
     // Perform the AJAX call to save the updated data
-    $.ajax({
+    HmsFeedback.submit(button, {
         url: '/Users/EditUser', // Controller URL for saving updated user data
         type: 'POST',
         data: JSON.stringify(user), // Send the user object as a JSON string
         contentType: 'application/json', // Set the content type to JSON
+        headers: { RequestVerificationToken: form.elements.__RequestVerificationToken.value },
         success: function (response) {
             if (response.success) {
-                alert(response.message); // Success message
+                HmsFeedback.notice("User record saved.", "success");
                 $("#editUserModal").modal('hide'); // Close modal
-                $("#userForm")[0].reset(); // Reset form
+                form.reset();
 
                 // Reload the Partial View (_Users)
                 loadUsersPartial();
-            } else {
-                alert("Error: " + response.message);
+            } else if (!HmsFeedback.showFieldErrors(form, response.errors)) {
+                HmsFeedback.notice(response.message || 'Unable to save the user record.');
             }
         },
         error: function () {
-            alert("An error occurred while saving user data.");
+            HmsFeedback.notice("An error occurred while saving user data.");
         }
     });
 }
@@ -105,47 +95,49 @@ function accessUser(userId) {
                 // Set checkboxes based on user access
                 $('#accessPatients').prop('checked', response.data.CanAccessPatients);
                 $('#accessPharmacy').prop('checked', response.data.CanAccessPharmacy);
-                $('#accessStaff').prop('checked', response.data.CanAccessStaff);
+                $('#accessBilling').prop('checked', response.data.CanAccessBilling);
+                //$('#accessStaff').prop('checked', response.data.CanAccessStaff);
                 $('#accessUsers').prop('checked', response.data.CanAccessUsers);
 
                 // Show modal
                 $('#accessUserModal').modal('show');
             } else {
-                alert("Failed to fetch user access details.");
+                HmsFeedback.notice("Failed to fetch user access details.");
             }
         },
         error: function () {
-            alert("Error retrieving user access.");
+            HmsFeedback.notice("Error retrieving user access.");
         }
     });
 }
 
 // Save User Access
-function saveUserAccess() {
+function saveUserAccess(button) {
     var userId = $('#AuserId').val();
     var accessData = {
         UserID: userId,
         CanAccessPatients: $('#accessPatients').is(':checked'),
         CanAccessPharmacy: $('#accessPharmacy').is(':checked'),
-        CanAccessStaff: $('#accessStaff').is(':checked'),
+        CanAccessBilling: $('#accessBilling').is(':checked'),
+        //CanAccessStaff: $('#accessStaff').is(':checked'),
         CanAccessUsers: $('#accessUsers').is(':checked')
     };
 
-    $.ajax({
+    HmsFeedback.submit(button, {
         url: '/Users/UpdateUserAccess',
         type: 'POST',
         contentType: 'application/json',
         data: JSON.stringify(accessData),
         success: function (response) {
             if (response.success) {
-                alert("User access updated successfully.");
+                HmsFeedback.notice("Module access updated.", "success");
                 $('#accessUserModal').modal('hide');
             } else {
-                alert("Failed to update user access.");
+                HmsFeedback.notice("Failed to update user access.");
             }
         },
         error: function () {
-            alert("Error updating user access.");
+            HmsFeedback.notice("Error updating user access.");
         }
     });
 }

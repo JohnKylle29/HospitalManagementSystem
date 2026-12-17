@@ -1,10 +1,23 @@
 ﻿using System.Web;
 using System.Web.Optimization;
+using System.Globalization;
+using System.IO;
+using System.Web.Mvc;
 
 namespace HospitalManagementSystem
 {
     public class BundleConfig
     {
+        public static string VersionedAsset(UrlHelper url, string virtualPath)
+        {
+            var assetUrl = url.Content(virtualPath);
+            var filePath = url.RequestContext.HttpContext.Server.MapPath(virtualPath);
+            if (!File.Exists(filePath)) return assetUrl;
+
+            var version = File.GetLastWriteTimeUtc(filePath).Ticks.ToString(CultureInfo.InvariantCulture);
+            return assetUrl + "?v=" + version;
+        }
+
         // For more information on bundling, visit https://go.microsoft.com/fwlink/?LinkId=301862
         public static void RegisterBundles(BundleCollection bundles)
         {

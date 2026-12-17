@@ -1,0 +1,17 @@
+# Visual Studio and build output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Restored NuGet packages
+packages/
+
+# Local configuration and database files
+ConnectionStrings.config
+Backups/
+*.bak
+*.mdf
+*.ldf
+*.bacpac

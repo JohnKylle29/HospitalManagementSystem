@@ -1,41 +1,29 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="@System.Globalization.CultureInfo.CurrentCulture.TwoLetterISOLanguageName">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@ViewData["Title"]</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #f8f9fa;
-        }
-
-        .auth-container {
-            width: 100%;
-            max-width: 400px;
-            padding: 30px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-    </style>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewData["Title"] | HMS</title>
+    <link rel="icon" type="image/png" href="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/img/hms-mark.png"))">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/css/hms.css"))">
 </head>
-<body>
-
-    <div class="auth-container">
-        @RenderBody()
+<body class="hms-auth">
+    <div class="hms-auth-shell">
+        <div class="hms-auth-brand-panel">
+            <a class="hms-brand" href="@Url.Action("Login", "Login")">
+                <img src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Content/img/hms-mark.png"))" width="48" height="48" alt="">
+                <span class="hms-wordmark">HMS<small>Hospital Management System</small></span>
+            </a>
+        </div>
+        <main class="hms-auth-main">
+            <div class="hms-auth-card">@RenderBody()</div>
+        </main>
     </div>
-
-    @RenderSection("Scripts", required: false)
-
+    <div id="hms-notices" class="hms-notices"></div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/Scripts/js/Registration.js"></script>
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/HmsFeedback.js"))"></script>
+    @RenderSection("Scripts", required: false)
 </body>
 </html>

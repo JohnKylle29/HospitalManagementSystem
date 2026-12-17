@@ -1,0 +1,104 @@
+@model HospitalManagementSystem.Models.InventoryStockReport
+@using HospitalManagementSystem.Models
+@{
+    ViewBag.Title = "Inventory Stock Report";
+    ViewBag.WorkspaceTitle = "Inventory Stock Report";
+    ViewBag.ActiveSection = "inventory";
+    var filterName = Model.StockFilter == "low" ? "Low stock" : Model.StockFilter == "out" ? "Out of stock" : "All items";
+}
+
+<section class="hms-report hms-stock-report" aria-labelledby="hms-stock-report-title">
+    <header class="hms-report-header">
+        <div>
+            <a class="hms-report-controls load-content" href="@Url.Action("Index", "Dashboard")"
+               data-url="@Url.Action("Inventory", "Inventory")" data-section="inventory">
+                <i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Inventory
+            </a>
+            <h1 id="hms-stock-report-title">Inventory Stock Report</h1>
+        </div>
+        @if (Model.ErrorMessage == null)
+        {
+            <button type="button" class="btn btn-outline-secondary hms-report-controls" onclick="window.print()">
+                <i class="bi bi-printer" aria-hidden="true"></i> Print report
+            </button>
+        }
+    </header>
+
+    <form class="hms-report-filters hms-report-controls" method="get" action="@Url.Action("StockReport", "Inventory")" aria-label="Filter inventory stock">
+        <div>
+            <label class="form-label" for="stock-filter">Stock status</label>
+            <select class="form-select" id="stock-filter" name="stockFilter">
+                <option value="all" selected="@(Model.StockFilter == "all")">All items</option>
+                <option value="low" selected="@(Model.StockFilter == "low")">Low stock</option>
+                <option value="out" selected="@(Model.StockFilter == "out")">Out of stock</option>
+            </select>
+        </div>
+        <div>
+            <label class="form-label" for="stock-cutoff">Low-stock cutoff (units)</label>
+            <input class="form-control" type="number" id="stock-cutoff" name="lowStockCutoff"
+                   value="@Model.LowStockCutoff" min="0" max="2147483647" step="1" required>
+        </div>
+        <button class="btn btn-primary" type="submit">Apply filters</button>
+        <a class="btn btn-outline-secondary" href="@Url.Action("StockReport", "Inventory")">Reset filters</a>
+    </form>
+
+    @if (Model.ErrorMessage != null)
+    {
+        <p class="hms-notice hms-notice--error" role="alert">@Model.ErrorMessage</p>
+    }
+    else
+    {
+        <dl class="hms-summary-grid hms-report-summary" aria-label="Totals across all inventory items">
+            <div class="hms-summary-card">
+                <dt>Total supply items</dt>
+                <dd><strong>@Model.TotalItems.ToString("N0")</strong></dd>
+            </div>
+            <div class="hms-summary-card">
+                <dt>Low stock</dt>
+                <dd><strong>@Model.LowStockItems.ToString("N0")</strong></dd>
+            </div>
+            <div class="hms-summary-card">
+                <dt>Out of stock</dt>
+                <dd><strong>@Model.OutOfStockItems.ToString("N0")</strong></dd>
+            </div>
+        </dl>
+
+        <p class="hms-report-period">Showing @filterName &middot; Low-stock cutoff: @Model.LowStockCutoff units</p>
+
+        if (Model.Items.Count == 0)
+        {
+            <p class="hms-state">No supply items match this filter.</p>
+        }
+        else
+        {
+            <div class="table-responsive hms-report-table">
+                <table class="table hms-table mb-0 align-middle">
+                    <caption class="visually-hidden">Current quantities for the selected stock status</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Supply ID</th>
+                            <th scope="col">Supply name</th>
+                            <th scope="col">Available quantity</th>
+                            <th scope="col">Stock status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Items)
+                        {
+                            var badge = item.Status == InventoryStockStatus.OutOfStock ? "text-bg-danger"
+                                : item.Status == InventoryStockStatus.LowStock ? "text-bg-warning" : "text-bg-success";
+                            var status = item.Status == InventoryStockStatus.OutOfStock ? "Out of stock"
+                                : item.Status == InventoryStockStatus.LowStock ? "Low stock" : "In stock";
+                            <tr>
+                                <td>@item.SupplyID</td>
+                                <td>@item.SupplyName</td>
+                                <td>@item.SupplyQty.ToString("N0")</td>
+                                <td><span class="badge rounded-pill @badge">@status</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    }
+</section>

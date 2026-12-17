@@ -1,59 +1,48 @@
-﻿@{
-    ViewBag.Title = "Registration";
+@{
+    ViewData["Title"] = "Register";
     Layout = "~/Views/Shared/_AuthLayout.cshtml";
 }
 
-<div class="text-center mb-4">
-    <h2 class="fw-bold">Create an Account</h2>
-</div>
+<h1>Create an account</h1>
+<div id="hms-auth-feedback"></div>
 
-<form id="registrationForm" class="mx-auto" style="max-width: 400px;">
-
-    <div class="mb-3">
-        <label for="fullname" class="form-label">Full Name</label>
-        <input type="text" id="fullname" name="FullName" class="form-control" required />
+<form id="registrationForm">
+    @Html.AntiForgeryToken()
+    <div class="hms-auth-fields">
+        <div>
+            <label for="fullname" class="form-label">Full name</label>
+            <input type="text" id="fullname" name="FullName" class="form-control" autocomplete="name" required>
+        </div>
+        <div>
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" id="email" name="Email" class="form-control" autocomplete="email" maxlength="254" required>
+        </div>
+        <div>
+            <label for="username" class="form-label">Username</label>
+            <input type="text" id="username" name="Username" class="form-control" autocomplete="username" maxlength="100" required>
+        </div>
+        <div>
+            <label for="department" class="form-label">Department</label>
+            <select class="form-select" id="department" required>
+                <option value="" selected disabled>Select department</option>
+                <option value="Department 1">Department 1</option>
+                <option value="Department 2">Department 2</option>
+                <option value="Department 3">Department 3</option>
+            </select>
+        </div>
+        <div>
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" name="Password" class="form-control" autocomplete="new-password" required>
+        </div>
+        <div>
+            <label for="confirm-password" class="form-label">Confirm password</label>
+            <input type="password" id="confirm-password" class="form-control" autocomplete="new-password" data-required-message="Enter your password again." required>
+        </div>
     </div>
-
-    <div class="mb-3">
-        <label for="email" class="form-label">Email Address</label>
-        <input type="email" id="email" name="Email" class="form-control" required />
-    </div>
-
-    <div class="mb-3">
-        <label for="username" class="form-label">Username</label>
-        <input type="text" id="username" name="Username" class="form-control" required />
-    </div>
-
-    <div class="mb-3">
-        <label for="password" class="form-label">Password</label>
-        <input type="password" id="password" name="Password" class="form-control" required />
-    </div>
-
-    <div class="mb-3">
-        <label for="confirm-password" class="form-label">Confirm Password</label>
-        <input type="password" id="confirm-password" class="form-control" required />
-    </div>
-
-    @*<div class="mb-3">
-        <label for="department" class="form-label">Department</label>
-        <input type="text" id="department" name="Department" class="form-control" required />
-    </div>*@
-
-    <div class="mb-3">
-        <label for="department" class="form-label">Department</label>
-        <select class="form-select" id="department" required>
-            <option value="" selected disabled>Select Department</option>
-            <option value="Department 1">Department 1</option>
-            <option value="Department 2">Department 2</option>
-            <option value="Department 3">Department 3</option>
-        </select>
-    </div>
-
-    <div class="text-center">
-        <button type="submit" class="btn btn-primary w-100">Register</button>
-    </div>
-
-    <p class="text-center mt-3">
-        Already have an account? <a href="@Url.Action("Login", "Login")">Login here</a>
-    </p>
+    <button type="submit" class="btn btn-primary w-100">Create account</button>
+    <p class="hms-auth-switch">Already have an account? <a href="@Url.Action("Login", "Login")">Sign in</a></p>
 </form>
+
+@section Scripts {
+    <script src="@(HospitalManagementSystem.BundleConfig.VersionedAsset(Url, "~/Scripts/js/Registration.js"))"></script>
+}

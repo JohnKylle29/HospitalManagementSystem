@@ -1,14 +1,9 @@
-﻿using System;
+using System;
 using System.Configuration;
 using System.Data.SqlClient;
 using System.Data;
-using System.IO;
-using System.Security.Cryptography;
-using System.Text;
 using System.Web.Mvc;
-using Newtonsoft.Json;
 using HospitalManagementSystem.Models;
-using BCrypt.Net;
 
 namespace HospitalManagementSystem.Controllers
 {
@@ -23,49 +18,49 @@ namespace HospitalManagementSystem.Controllers
         }
 
         [HttpPost]
+        [ValidateAccountRequest]
         public JsonResult SaveUser(Users user)
         {
+            if (user == null || string.IsNullOrWhiteSpace(user.Password) ||
+                string.IsNullOrWhiteSpace(user.FullName) || string.IsNullOrWhiteSpace(user.Department))
+                return Json(new { success = false, message = "Complete the required registration fields." });
+
+            var errors = AccountIdentity.Validate(user);
+            if (errors.Count > 0)
+                return Json(new { success = false, message = "Check the highlighted fields.", errors });
+
             try
             {
-                using (SqlConnection conn = new SqlConnection(_connectionString))
+                var passwordHash = BCrypt.Net.BCrypt.HashPassword(user.Password);
+                using (var connection = new SqlConnection(_connectionString))
                 {
-                    conn.Open();
-
-                    // Check if username already exists
-                    string checkQuery = "SELECT COUNT(*) FROM Users WHERE Username = @Username";
-                    using (SqlCommand checkCmd = new SqlCommand(checkQuery, conn))
+                    connection.Open();
+                    using (var transaction = connection.BeginTransaction(IsolationLevel.Serializable))
                     {
-                        checkCmd.Parameters.AddWithValue("@Username", user.Username);
-                        int count = (int)checkCmd.ExecuteScalar();
-                        if (count > 0)
+                        errors = AccountIdentity.FindConflicts(connection, transaction, user);
+                        if (errors.Count > 0)
+                            return Json(new { success = false, message = "Check the highlighted fields.", errors });
+
+                        const string query = @"INSERT INTO dbo.Users (FullName, Username, Email, Password, Department, Role)
+                            VALUES (@FullName, @Username, @Email, @Password, @Department, N'User');";
+                        using (var command = new SqlCommand(query, connection, transaction))
                         {
-                            return Json(new { success = false, message = "Username already exists!" });
+                            AccountIdentity.AddParameters(command, user);
+                            command.Parameters.AddWithValue("@FullName", user.FullName);
+                            command.Parameters.AddWithValue("@Password", passwordHash);
+                            command.Parameters.AddWithValue("@Department", user.Department);
+                            command.ExecuteNonQuery();
                         }
-                    }
-
-                    // Insert new user
-                    string query = @"INSERT INTO Users (FullName, Username, Email, Password, Department, Role)
-                             VALUES (@FullName, @Username, @Email, @Password, @Department, @Role)";
-
-                    using (SqlCommand cmd = new SqlCommand(query, conn))
-                    {
-                        cmd.Parameters.AddWithValue("@FullName", user.FullName);
-                        cmd.Parameters.AddWithValue("@Username", user.Username);
-                        cmd.Parameters.AddWithValue("@Email", user.Email);
-                        cmd.Parameters.AddWithValue("@Password", BCrypt.Net.BCrypt.HashPassword(user.Password)); // Hash password
-                        cmd.Parameters.AddWithValue("@Department", user.Department);
-                        cmd.Parameters.AddWithValue("@Role", "User"); // Default Role
-                        cmd.ExecuteNonQuery();
+                        transaction.Commit();
                     }
                 }
                 return Json(new { success = true, message = "User registered successfully!" });
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                return Json(new { success = false, message = ex.Message });
+                return Json(new { success = false, message = "The account could not be created. Try again." });
             }
         }
-
 
     }
 }

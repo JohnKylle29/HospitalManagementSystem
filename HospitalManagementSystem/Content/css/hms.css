@@ -1,0 +1,318 @@
+:root {
+    --hms-ink: #18283b;
+    --hms-muted: #52657a;
+    --hms-navy: #11283e;
+    --hms-workspace: #f3f6f8;
+    --hms-line: #dce5ec;
+    --hms-teal: #08736b;
+    --hms-teal-dark: #065e58;
+    --hms-teal-light: #e5f5f1;
+    --hms-radius: 14px;
+}
+
+body.hms-app, body.hms-auth {
+    margin: 0;
+    background: var(--hms-workspace);
+    color: var(--hms-ink);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: .9375rem;
+}
+
+.hms-app :focus-visible, .hms-auth :focus-visible {
+    outline: 3px solid #119d91;
+    outline-offset: 3px;
+}
+
+.hms-app .btn, .hms-auth .btn { font-weight: 600; border-radius: 8px; }
+.hms-app .btn-primary, .hms-auth .btn-primary, .hms-app .btn-save {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--hms-teal);
+    --bs-btn-border-color: var(--hms-teal);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--hms-teal-dark);
+    --bs-btn-hover-border-color: var(--hms-teal-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--hms-teal-dark);
+    --bs-btn-active-border-color: var(--hms-teal-dark);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--hms-teal);
+    --bs-btn-disabled-border-color: var(--hms-teal);
+    --bs-btn-focus-shadow-rgb: 8, 115, 107;
+}
+.hms-app .btn-warning, .hms-app .btn-cancel {
+    --bs-btn-color: var(--hms-ink);
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: #c9d5df;
+    --bs-btn-hover-bg: #eef3f7;
+    --bs-btn-hover-border-color: #a8b9c8;
+    --bs-btn-active-bg: #e6edf3;
+    --bs-btn-active-border-color: #a8b9c8;
+}
+.hms-app .btn[aria-busy="true"]::after, .hms-auth .btn[aria-busy="true"]::after {
+    content: "";
+    display: inline-block;
+    margin-inline-start: .55rem;
+    width: .8em;
+    height: .8em;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: hms-spin .75s linear infinite;
+}
+@keyframes hms-spin { to { transform: rotate(360deg); } }
+
+.hms-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .75rem;
+    color: #fff;
+    text-decoration: none;
+}
+.hms-brand:hover { color: #fff; }
+.hms-brand img { border-radius: 11px; flex: none; }
+.hms-wordmark { font-size: 1.45rem; font-weight: 750; line-height: 1.15; }
+.hms-wordmark small { display: block; color: #bdcedd; font-size: .74rem; font-weight: 500; margin-top: .25rem; }
+
+.hms-auth-shell { display: grid; grid-template-columns: minmax(235px, 32%) minmax(0, 1fr); min-height: 100vh; }
+.hms-auth-brand-panel {
+    padding: clamp(1.5rem, 4vw, 4.25rem);
+    background: radial-gradient(ellipse at bottom left, #164b52, transparent 73%), var(--hms-navy);
+}
+.hms-auth-main { display: grid; place-items: center; padding: clamp(1rem, 5vw, 4rem); }
+.hms-auth-card {
+    width: min(100%, 620px);
+    padding: clamp(1.3rem, 4vw, 2.6rem);
+    background: #fff;
+    border: 1px solid var(--hms-line);
+    border-radius: 20px;
+    box-shadow: 0 16px 40px #1b354b0a;
+}
+.hms-auth-card:has(#loginForm) { max-width: 455px; }
+.hms-auth-card h1 { margin: 0 0 1.65rem; font-size: clamp(1.65rem, 4vw, 2.1rem); font-weight: 730; letter-spacing: -.025em; }
+.hms-auth-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.hms-auth-card .form-control, .hms-auth-card .form-select, .hms-auth-card .btn { min-height: 44px; }
+.hms-auth-switch { margin: 1.25rem 0 0; color: var(--hms-muted); text-align: center; }
+.hms-auth-switch a { color: var(--hms-teal-dark); font-weight: 650; }
+
+.hms-shell { display: grid; grid-template-columns: 245px minmax(0, 1fr); min-height: 100vh; }
+.hms-sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    padding: 1.1rem .85rem;
+    overflow-y: auto;
+    background: var(--hms-navy);
+    color: #fff;
+}
+.hms-sidebar-header { display: flex; align-items: center; justify-content: space-between; margin: .35rem .45rem 1.8rem; }
+.hms-nav-group { margin-top: 1.25rem; }
+.hms-nav-group p { color: #a8bdcd; font-size: .73rem; font-weight: 650; margin: 0 0 .35rem .75rem; }
+.hms-nav-link {
+    display: flex;
+    gap: .65rem;
+    align-items: center;
+    min-height: 42px;
+    padding: .55rem .75rem;
+    border-radius: 8px;
+    color: #dbe7ef;
+    font-weight: 550;
+    text-decoration: none;
+}
+.hms-nav-link i { font-size: 1rem; width: 1.2rem; text-align: center; }
+.hms-nav-link:hover { color: #fff; background: #203b52; }
+.hms-nav-link[aria-current="page"] { color: #fff; background: #1a5052; box-shadow: inset 3px 0 #6ce2cd; }
+.hms-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    min-height: 66px;
+    padding: .65rem clamp(1rem, 3vw, 2.5rem);
+    border-bottom: 1px solid var(--hms-line);
+    background: #fff;
+    font-weight: 650;
+}
+.hms-account, .hms-icon-button {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    padding: .25rem .45rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    line-height: 1.15;
+}
+.hms-account:hover, .hms-icon-button:hover { border-color: var(--hms-line); }
+.hms-account img { object-fit: cover; border-radius: 50%; background: var(--hms-workspace); }
+.hms-account strong, .hms-account small { display: block; text-align: start; }
+.hms-account small { margin-top: .2rem; color: var(--hms-muted); }
+.hms-nav-close, .hms-nav-toggle { display: none; }
+.hms-skip-link { position: fixed; z-index: 2000; background: #fff; padding: .75rem 1rem; }
+.hms-content { max-width: 1500px; margin: auto; padding: clamp(.85rem, 3vw, 2.5rem); }
+.hms-content:focus { outline: none; }
+
+.hms-dashboard-header h1 { margin: 0 0 1.45rem; font-size: clamp(1.6rem, 3.5vw, 2.2rem); font-weight: 730; letter-spacing: -.025em; }
+.hms-summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
+.hms-summary-card { padding: 1rem 1.2rem; border: 1px solid var(--hms-line); border-radius: var(--hms-radius); background: #fff; }
+.hms-summary-card dt { font-size: .875rem; font-weight: 650; }
+.hms-summary-card dd { margin: .3rem 0 0; }
+.hms-summary-card dd strong { display: block; font-size: clamp(1.65rem, 3vw, 2.2rem); line-height: 1.1; font-weight: 730; font-variant-numeric: tabular-nums; }
+.hms-summary-card small { display: block; margin-top: .15rem; color: var(--hms-muted); }
+.hms-summary-ready { border-color: #acd8ce; background: var(--hms-teal-light); }
+.hms-summary-ready dd strong { color: var(--hms-teal-dark); }
+.hms-report-header { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.hms-report-header a { display: inline-block; margin-bottom: .45rem; color: var(--hms-teal-dark); }
+.hms-report-header h1 { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2.2rem); font-weight: 730; letter-spacing: -.025em; }
+.hms-report-filters { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1.25rem; }
+.hms-report-period { color: var(--hms-muted); }
+.hms-report-summary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); max-width: 670px; }
+.hms-stock-report .hms-report-summary { max-width: 800px; }
+.hms-report-table { background: #fff; border: 1px solid var(--hms-line); border-radius: var(--hms-radius); }
+.hms-module-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; }
+.hms-module-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .9rem;
+    padding: 1.2rem;
+    border: 1px solid var(--hms-line);
+    border-radius: var(--hms-radius);
+    background: #fff;
+    color: var(--hms-ink);
+    text-decoration: none;
+}
+.hms-module-card:hover { border-color: var(--hms-teal); color: var(--hms-ink); }
+.hms-module-card strong, .hms-module-card small { display: block; }
+.hms-module-card small { margin-top: .25rem; color: var(--hms-muted); }
+.hms-module-icon { display: grid; place-items: center; background: var(--hms-teal-light); color: var(--hms-teal-dark); width: 44px; height: 44px; border-radius: 10px; }
+.hms-module-arrow { color: var(--hms-teal-dark); }
+
+.hms-content .page-wrapper, .hms-content .page-content, .hms-content .page-content > .container {
+    max-width: none;
+    padding: 0;
+    margin: 0 !important;
+}
+.hms-content .custom-card { border: 1px solid var(--hms-line); border-radius: var(--hms-radius); }
+.hms-content .custom-card > .card-header {
+    border-color: var(--hms-line);
+    background: #fff !important;
+    color: var(--hms-ink) !important;
+    padding: 1.05rem 1.2rem;
+    gap: .75rem;
+    flex-wrap: wrap;
+}
+.hms-content .custom-card .patient-list-title { font-size: 1.25rem; letter-spacing: -.015em; }
+.hms-content .custom-card > .card-body { padding: clamp(.7rem, 2vw, 1.2rem); }
+.hms-content .hms-table { min-width: 530px; border-color: var(--hms-line); }
+.hms-content table.hms-table > thead > tr > th,
+.hms-content table.hms-table > tbody > tr > td {
+    text-align: center;
+    vertical-align: middle;
+}
+.hms-content table.hms-table.dataTable > thead > tr > th.sorting,
+.hms-content table.hms-table.dataTable > thead > tr > th.sorting_asc,
+.hms-content table.hms-table.dataTable > thead > tr > th.sorting_desc { padding-inline: 1.55rem; }
+.hms-content .hms-table th { padding: .8rem .8rem; background: #eff4f7; color: #30465d; font-size: .82rem; }
+.hms-content .hms-table td { padding: .7rem .8rem; }
+.hms-content .hms-table td:last-child .btn { margin: .14rem .18rem .14rem 0; }
+.hms-content .hms-table td .btn i { margin-right: .14rem; }
+.hms-content .dataTables_wrapper .dataTables_filter,
+.hms-content .dataTables_wrapper .dataTables_length { margin: .2rem 0 .8rem; color: var(--hms-muted); }
+.hms-content .dataTables_wrapper .dataTables_filter input,
+.hms-content .dataTables_wrapper .dataTables_length select { border: 1px solid #b9c9d6; background: #fff; border-radius: 8px; padding: .4rem .55rem; }
+.hms-content .dataTables_wrapper .dataTables_info,
+.hms-content .dataTables_wrapper .dataTables_paginate { padding-top: .75rem; }
+.hms-state { padding: 1.25rem; background: #fff; border: 1px solid var(--hms-line); border-radius: var(--hms-radius); }
+.hms-state h1, .hms-state h2 { font-size: 1.25rem; }
+.hms-state p:last-child { margin-bottom: 0; }
+
+.hms-app .modal-content { border: none; border-radius: var(--hms-radius); box-shadow: 0 18px 55px #11283e24; }
+.hms-app .modal-header { color: var(--hms-ink) !important; background: #f3f7fa !important; border-color: var(--hms-line); }
+.hms-app .modal-header .btn-close { filter: none; }
+.hms-app .modal-body { padding: clamp(.9rem, 3vw, 1.5rem); }
+.hms-app .modal-footer { border-color: var(--hms-line); gap: .25rem; }
+.hms-app .form-label, .hms-auth .form-label { font-weight: 600; }
+.hms-app .form-control, .hms-app .form-select, .hms-auth .form-control, .hms-auth .form-select { border-color: #b9c9d6; border-radius: 8px; }
+.hms-app .form-control[readonly] { background: #f2f6f8; }
+.hms-app [aria-invalid="true"], .hms-auth [aria-invalid="true"] { border-color: #b42332; }
+.hms-field-feedback { color: #a61e2d; font-size: .82rem; margin-top: .35rem; }
+.hms-record-id { margin: 0; color: var(--hms-muted); font-size: .84rem; }
+.hms-payment-total { margin-inline-end: auto; font-weight: 700; }
+.hms-line-items { overflow-x: auto; }
+.hms-line-items > .d-flex, .hms-line-items > .list-group { min-width: 460px; }
+.hms-app .supply-row { row-gap: .45rem; }
+
+.hms-notices { position: fixed; inset: auto 1rem 1rem auto; z-index: 1100; width: min(390px, calc(100% - 2rem)); }
+.hms-notice {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .82rem .95rem;
+    margin-bottom: .65rem;
+    border-radius: 10px;
+    border: 1px solid #ebc8cc;
+    background: #fff3f3;
+    color: #7c222e;
+}
+.hms-notices .hms-notice { box-shadow: 0 8px 22px #11283e25; }
+.hms-notice .btn-close { flex: none; }
+.hms-notice-copy { flex: 1; overflow-wrap: anywhere; }
+.hms-notice-symbol {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    width: 1.45rem;
+    height: 1.45rem;
+    border-radius: 50%;
+    background: currentColor;
+    font-size: .82rem;
+    line-height: 1;
+}
+.hms-notice-symbol::before { color: #fff; font-weight: 700; content: "!"; }
+.hms-notice--success .hms-notice-symbol::before { content: "✓"; }
+.hms-notice--info .hms-notice-symbol::before { content: "i"; }
+.hms-notice--success { background: #eaf8f1; color: #12573c; border-color: #b9e3cc; }
+.hms-notice--info { background: #edf6fa; color: #214d69; border-color: #c2e0eb; }
+.hms-confirm { width: min(440px, calc(100% - 2rem)); padding: 1.45rem; border: 1px solid var(--hms-line); border-radius: var(--hms-radius); color: var(--hms-ink); }
+.hms-confirm::backdrop { background: #10283d78; }
+.hms-confirm-title { margin-bottom: .65rem; font-size: 1.25rem; font-weight: 700; }
+.hms-confirm-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .6rem; }
+
+@media (max-width: 900px) {
+    .hms-shell { display: block; }
+    .hms-sidebar { position: fixed; inset: 0 auto 0 0; z-index: 1040; width: min(270px, 85vw); transform: translateX(-100%); }
+    .hms-nav-open { overflow: hidden; }
+    .hms-nav-open .hms-sidebar { transform: none; }
+    .hms-nav-scrim { position: fixed; inset: 0; z-index: 1030; background: #10283d72; }
+    .hms-nav-close, .hms-nav-toggle { display: inline-flex; }
+    .hms-nav-toggle { font-size: 1.3rem; }
+    .hms-auth-shell { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    .hms-auth-brand-panel { padding: 1.05rem 1.25rem; }
+}
+@media (max-width: 500px) {
+    .hms-auth-fields { grid-template-columns: 1fr; }
+    .hms-account span { display: none; }
+    .hms-table .btn { white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hms-app .btn[aria-busy="true"]::after, .hms-auth .btn[aria-busy="true"]::after { animation: none; }
+}
+
+@media print {
+    body.hms-app:has(.hms-report) { background: #fff; }
+    .hms-shell:has(.hms-report) { display: block; }
+    .hms-shell:has(.hms-report) :is(.hms-sidebar, .hms-topbar, .hms-report-controls, .hms-nav-scrim),
+    body.hms-app:has(.hms-report) .hms-notices { display: none !important; }
+    .hms-shell:has(.hms-report) .hms-content { max-width: none; padding: 0; }
+    .hms-report-summary { display: flex; gap: 1rem; break-inside: avoid; }
+    .hms-report-summary .hms-summary-card { min-width: 0; flex: 1; }
+    .hms-report-table { overflow: visible; }
+    .hms-report-table .hms-table { min-width: 0; }
+    .hms-report-table thead { display: table-header-group; }
+    .hms-report-table tr { break-inside: avoid; }
+}
